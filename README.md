@@ -30,14 +30,16 @@ All of the chapters for the lab have already been published.
 
 ## Lab notebook usage
 
-10. Click on the file icon at the top of the left sidebar to open the file explorer (or press `Ctrl+Shift+E` on Windows/Linux or `Cmd+Shift+E` on Mac)
-11. Right click on the file you want to edit and select "Open With..." > "Quarto Visual Editor"
-12. Make at least one change to the file and save it (or press `Ctrl+S` on Windows/Linux or `Cmd+S` on Mac)
-13. Click the "Source Control" icon at the top of the left sidebar (or press `Ctrl+Shift+G` on Windows/Linux or `Cmd+Shift+G` on Mac)
-14. Click the "+" icon next to the file you edited to stage your changes or right click on the file and select "Stage Changes"
-15. In the text box above the Commit button, enter a commit message that briefly describes the change(s) you made
-16. Click the right side of the commit button to access a dropdown menu and select "Commit & Push"
-17. In your fork on GitHub, click "Actions" to watch your website being built (it takes a few minutes; a green check mark means it worked)
-18. Visit your website at `https://<USERNAME>.github.io/lab` (replace `<USERNAME>` with your GitHub username); this is the link you submit for the lab notebook
+10. Click the blue "Trust Folder & Continue" button
+11. Click on the file icon at the top of the left sidebar to open the file explorer (or press `Ctrl+Shift+E` on Windows/Linux or `Cmd+Shift+E` on Mac)
+12. Right click on the file you want to edit and select "Open With..." > Configure default editor for '`*.qmd`'..." > "Quarto Visual Editor"
+13. Click on the blue "Use Visual Mode" button
+13. Make at least one change to the file
+14. Click the "Source Control" icon at the top of the left sidebar (or press `Ctrl+Shift+G` on Windows/Linux or `Cmd+Shift+G` on Mac)
+16. To the right of the text box above the blue "✓ Commit" button, click the button with the two [astroids](https://en.wikipedia.org/wiki/Astroid#:~:text=a%20hypocycloid%20with%20four%20cusps)
+17. Click the blue "✓ Commit" button
+18. Click the blue "🗘 Sync Changes 1↑" button
+19. In your fork on GitHub, click "Actions" to watch your website being built (it takes a few minutes; a green check mark means it worked)
+20. Visit your website at `https://<USERNAME>.github.io/lab` (replace `<USERNAME>` with your GitHub username); this is the link you submit for the lab notebook
 
 If you get stuck on any of the steps above, press `Ctrl+Shift+P` on Windows/Linux or `Cmd+Shift+P` on Mac and type the action you want to perform.
