@@ -1,0 +1,740 @@
+# **Mendelian Genetics in Corn and Chi-Square Testing**
+
+**Lab Objectives**
+
+**The purpose of this lab is to help you understand how traits are inherited by:**
+
+1.  Identifying visible traits (phenotypes) in corn kernels
+
+2.  Collecting and organizing data
+
+3.  Using Punnett squares to predict genetic outcomes
+
+4.  Calculating expected values based on Mendelian genetics
+
+5.  Applying a chi-square (χ²) test to analyze data
+
+6.  Interpreting results using degrees of freedom and critical values
+
+7.  Drawing conclusions about whether traits follow Mendelian inheritance patterns
+
+## **Pre-Lab Activity 11.1: Questions**
+
+**A. Terms to Identify**
+
+Students should define the following:
+
+- Phenotype
+
+- Genotype
+
+- Dominant
+
+- Recessive
+
+- Monohybrid cross
+
+- Expected ratio
+
+- Observed data
+
+- Chi-square (χ²)
+
+- Degrees of freedom (df)
+
+- Significance level (p value)
+
+**B. Multiple Choice Questions (Pre-Lab)**
+
+1.  A monohybrid cross typically involves:
+
+    - A. Two traits
+
+    - B. One trait
+
+    - C. Three traits
+
+    - D. No traits
+
+2.  In a 3:1 ratio, the "3" represents:
+
+    - A. Recessive phenotype
+
+    - B. Dominant phenotype
+
+    - C. Genotypes only
+
+    - D. Total offspring
+
+3.  What does χ² measure?
+
+    - A. Genetic mutation
+
+    - B. Difference between observed and expected values
+
+    - C. DNA sequence
+
+    - D. Cell division
+
+**C. Short Answer Questions (Simple)**
+
+1.  What is the expected phenotypic ratio for a monohybrid cross?
+
+2.  Why do scientists use expected values?
+
+3.  What does a small difference between observed and expected values suggest?
+
+4.  How is the total sample size used in calculating expected values?
+
+## **Introduction: Corn Genetics**
+
+Genetics is the study of how traits are passed from parents to offspring. In this lab, you will explore these ideas using corn (Zea mays). Corn is a useful organism for studying genetics because each ear contains many kernels, and each kernel represents one offspring. These kernels clearly show visible traits, such as **color** (purple or yellow) and **shape** (round or wrinkled), making patterns of inheritance easier to observe.
+
+Traits are controlled by **genes**, which are located on chromosomes. For each gene, organisms inherit **two copies**, called **alleles**---one from each parent. These alleles can be the same (**homozygous**) or different (**heterozygous**). The combination of alleles is called the **genotype**, while the physical appearance of the trait is the **phenotype**.
+
+Some alleles are **dominant**, meaning they are expressed even if only one copy is present. Others are **recessive**, meaning they are only seen when two copies are present. For example, in corn, purple color is typically dominant over yellow, and round shape is dominant over wrinkled. Even if a recessive trait is not visible in one generation, it can reappear in later generations.
+
+The principles you will use in this lab were first described by **Gregor Mendel**. His **Law of Segregation** states that allele pairs separate during the formation of gametes, so each gamete carries only one allele. His **Law of Independent Assortment** states that different genes are inherited independently, as long as they are on different chromosomes.
+
+You will begin by using **Punnett squares** to predict the expected ratios of traits in offspring. In a **monohybrid cross** (one trait), the expected phenotypic ratio in the F2 generation is usually **3:1** (dominant to recessive). In a **dihybrid cross** (two traits), the expected ratio is typically **9:3:3:1**.
+
+However, real data rarely matches these ratios exactly. To test whether your results fit Mendelian predictions, you will use a **chi-square (χ²) test**. This statistical method helps determine whether differences between your observed data and expected values are due to random chance or suggest a different pattern of inheritance.
+
+By the end of this lab, you will connect genetic theory to real data and develop skills in scientific reasoning, data analysis, and interpretation---important tools for all areas of biology.
+
+The research question is: *Does simple Mendelian inheritance explain the color and shape of corn seeds?*
+
+If the answer is yes, then you are assuming that:
+
+1.  Each trait is controlled by two alleles that show complete dominance.
+
+2.  Each trait is determined by a single gene.
+
+3.  In the dihybrid cross, the genes for these traits are located on different chromosomes and assort independently.
+
+4.  The data you collected are accurate, meaning the seeds were counted, and their traits were identified correctly.
+
+**Monohybrid cross**
+
+In this cross, the first-generation parents were homozygous for a single trait, e.g., either PP for purple (dominant) or pp for yellow (recessive). The offspring of this cross is the F1 generation, all of which are the same genotype.
+
+Suppose you cross parental genotypes **PP × p\*p\***. Use the Punnett squares below to determine the possible genotypes and phenotypes of the **F1** and **F2** generations.
+
+**F1 Generation**
+
+  ---------------------------------------------------------------------------
+            **P**          **P**            
+  --------- -------------- ---------------- ---------------------------------
+   **p\***    Pp             Pp                 Phenotype ratio:
+
+   **p\***    Pp             Pp                 Genotype Ratio:
+  ---------------------------------------------------------------------------
+
+Next, cross two of the prodigies from the F1 generation above (Pp\* x Pp\*)
+
+**F2 Generation**
+
+  --------------------------------------------------------------------------
+            **P**          **p\***           
+  --------- -------------- ----------------- -------------------------------
+    **P**       PP              Pp               Phenotype ratio:
+
+   **p\***     Pp              pp                Genotype Ratio:
+  --------------------------------------------------------------------------
+
+**Note: P** refers to the dominant trait while **p\*** refers to the recessive trait.
+
+**Chi-Square in Genetics**
+
+In genetics, Punnett squares are used to predict the expected ratios of traits in offspring. However, real experimental data rarely match these predictions exactly. Slight differences between expected and observed results are common due to chance, sampling variation, or experimental error.
+
+The **chi-square (χ²) test** is a statistical method used to decide whether the differences between observed and expected results are **significant**, or simply due to random variation.
+
+The chi-square test compares:
+
+- What you **observed** in an experiment
+
+- What you **expected** based on a genetic hypothesis
+
+This allows you to evaluate whether your data **fits the expected genetic model**.
+
+**Key idea:**\
+The chi-square test helps determine whether deviations from expected ratios are due to chance or show a different genetic outcome.
+
+**Chi-Square Formula**
+
+**χ2=∑\[(O−E)^2^\] / E**
+
+Where:
+
+- **O** = observed value
+
+- **E** = expected value
+
+- **Σ** = sum of all data points
+
+**Using Chi-Square in a Monohybrid Cross**
+
+**Example: 3:1 Phenotypic Ratio**
+
+**Step 1: State Hypothesis**
+
+The observed results follow a **3:1 ratio** (dominant: recessive).
+
+**Step 2: Observed Data**
+
+- Tall = 78
+
+- Short = 22\
+    Total = 100
+
+**Step 3: Expected Values**
+
+- Tall = 75
+
+- Short = 25
+
+**Step 4: Calculate Chi-Square**
+
+**χ2=∑\[(O−E)^2^\] / E**
+
+χ2= \[([78−75]{.underline})^2^+([22−25]{.underline})^2^ \] = [9]{.underline} + [9]{.underline} = 0.12 + 0.36 = 0.48
+
+75 25 25 25
+
+**\
+Step 5: Degrees of Freedom**
+
+Degrees of freedom (**df**) represent the number of independent categories that can vary when calculating a chi-square value.
+
+In genetics chi-square problems, degrees of freedom are calculated using the formula:
+
+**df=number of categories−1**
+
+**Examples**
+
+- Monohybrid cross (2 categories: dominant and recessive):
+
+df=2−1=1
+
+- Dihybrid cross (4 categories: 9:3:3:1):
+
+df=4−1=3
+
+> **Why It Matters**
+>
+> The degrees of freedom determine which value you use from the chi-square table. This allows you to decide whether the difference between observed and expected results is significant.
+
+**Step 6: Interpretation**
+
+Compare χ² (0.48) to critical value (3.84 at p = 0.05, df = 1)
+
+Since: 0.48\<3.84
+
+> **Why 3.84 is the Critical Value for a population of two observations**
+>
+> The number **3.84** comes from a **chi-square distribution table** and represents a cutoff point based on:
+
+- **Degrees of freedom (df = 1)**
+
+- **Significance level (p = 0.05)**
+
+A graph of the Chi-squared distribution can be seen in figure 11.1.
+
+> This is the probability of rejecting the null hypothesis when it is true (a false positive).
+>
+> A **p-value of 0.05** means that there is a 5% chance that any difference between the observed and expected results is due to random chance. This sets out a cutoff point for deciding whether the result is significant.
+>
+> For a chi-square test with **1 degree of freedom**, this cutoff value (called the **critical value**) is **3.84**.
+>
+> So:
+
+- If your χ² value is **less than 3.84**, the difference is due to chance (not significant).
+
+- If your χ² value is **greater than 3.84**, the difference is unlikely due to chance (significant).
+
+That 5% region is called the **rejection region**.
+
+On the graph, our calculated Chi-squared value of 0.48 is far left of 3.84.
+
+![A graph with a line](images/lab11/fig-01.png){width="4.298611111111111in" height="2.275259186351706in"}
+
+A chi-square distribution curve with 1 degree of freedom is shown. The curve rises steeply on the left and gradually slopes downward to the right. A vertical line marks the critical value at 3.84 on the right side of the graph. The calculated chi-square value (0.48) is found far to the left of this line, in the high-probability region, showing that the result is not significant.
+
+**Figure 11.1**. Chi-Square Distribution Plot (df = 1)
+
+**This means:**
+
+- Your result is in the **high-probability region**
+
+- It is **not unusual at all**
+
+- It fits what we expect by chance
+
+**Monohybrid experiment**
+
+Next, create a hypothesis regarding the distribution of seeds you expect to see based on the Punnett square for the F2 generation you completed above.
+
+Expected Genotype and Phenotypes
+
+Based on your information about the F2 progeny, complete the table below.
+
+**Table 11.1. Genotypic and Phenotypic Ratios**
+
+  ---------------------------------------------------------------------------------------
+   **Genotype**      **ratio**       **Phenotype**   **ratio**   **Percentage expected**
+  -------------- ------------------ --------------- ----------- -------------------------
+      **PP**          1                **Purple**        3        75
+
+     **Pp\***         2                **Yellow**        1        25
+
+    **p\*p\***        1                                           
+  ---------------------------------------------------------------------------------------
+
+Working in groups of two, have one student read out the seed phenotypes while the other records the data in Table xxx. The kernels in this activity represent the **F2 generation**, as shown in the Punnett square completed earlier. Begin at one end of a row and count the number of seeds for each color, making sure not to count any seed more than once. Do not mark or remove the seeds from the cob. Use the provided rubber bands to divide the cob into sections to make counting easier. Record the number of purple seeds, yellow seeds, and the total number of seeds below.
+
+![](images/lab11/fig-02.jpg){.no-invert width="3.550913167104112in" height="1.8659569116360455in"}
+
+Photograph of a monohybrid ear of corn showing variation in a single trait, with kernels displaying two distinct phenotypes distributed across the cob.
+
+**Figure 11.2** Picture of a monohybrid ear of corn. Image source: Carolina Biological Supply ([www.carolina.com](https://www.carolina.com)).**\
+Observed Data**
+
+**Table 11.3 The number of purple (P) and yellow (p\*) kernels.**
+
+  -------------------------------------------------------------------------------------------------------
+                    **Row**                                                                  
+  ---------------- --------- ------- ------- ------- ------- ----------------- ------- ----- ------------
+   **Phenotypes**    **1**    **2**   **3**   **4**   **5**        **6**        **7**         **Total**
+
+         P            19       21       24      24      26          27           23               164                                               
+
+        p\*           6        13        10     6       7           6            9                57                                                        
+
+                                                              **Grand Total**                
+  -------------------------------------------------------------------------------------------------------
+
+Dominant Trait:  164
+Recessive Trait:  57
+
+Total Offspring: 221
+
+**Step 1: State the Hypothesis in a full sentence**
+
+Expected phenotypic ratio: 3:1
+
+**Step 2: Calculate Expected Values**
+
+Expected dominant: 166
+
+Expected recessive: 55
+
+**Hint:**
+
+- Multiply total × 3/4 for dominant
+
+- Multiply total × 1/4 for recessive
+
+**Monohybrid Chi Square testing**
+
+Using the data you generated from table11.3, you are now going to determine if the results obtained from an experiment or observation are consistent with the expected results. In this corn genetics study, we assume that purple seeds are dominant over yellow seeds. Based on this idea, we can predict the expected ratio of purple to yellow seeds in each F2 cob if Mendelian inheritance is occurring. You already calculated these expected ratios earlier using Punnett squares and genotype/phenotype predictions. Now, we will compare those expected results with the actual counts you observed. This comparison will help determine whether these traits follow Mendelian patterns. If your calculated Chi-square (χ²) value is higher than expected, it may indicate counting errors or that one or more of your assumptions may not be correct.
+
+**Steps to follow:**
+
+1.  Collect your data.
+
+2.  Using the total number of seeds (grand total) counted on your F2 cob (regardless of color), calculate how many purple and yellow seeds you would expect based on the predicted phenotypic ratio from the Punnett square. Multiply the expected ratio by the total number of seeds recorded in Table xx.x. Record these values in the "Expected" column of Table xx.x.
+
+3.  Subtract the expected value from the observed value for each phenotype and record the result in the "Deviation" column.
+
+4.  Square each deviation and enter the values in the "D²" column.
+
+5.  Divide each D² value by its corresponding expected value.
+
+6.  Add all these values together. This total is your Chi-square (χ²) test statistic.
+
+**Table 11.4 Table of Chi-square Calculations**
+
++---------------+------------------+--------------+-------------------+----------+----------------------+
+| **Phenotype** | **Observed (O)** | **Expected** | **Deviation (D)** | **D^2^** | **D^2^/E**           |
+|               |                  |              |                   |          |                      |
+|               |                  | **(E)**      | **D = (O-E)**     |          |                      |
++===============+==================+==============+===================+==========+======================+
+| **Purple**    |      164         |    166       |        -2         |    4     |      0.0240963855    |
++---------------+------------------+--------------+-------------------+----------+----------------------+
+| **Yellow**    |       57         |     55       |        2          |    4     |    0.0701754386      |
++---------------+------------------+--------------+-------------------+----------+----------------------+
+| **Total**     |      221         |     221      |                   |          |   0.0722891565       |
++---------------+------------------+--------------+-------------------+----------+----------------------+
+|               |                  |              |                   |          | Sum of all D2/E = c2 |
+|               |                  |              |                   |          |                      |
+|               |                  |              |                   |          | **c2=0.0722891565**  |
++---------------+------------------+--------------+-------------------+----------+----------------------+
+
+The ratio predicted from your Punnett square will differ slightly from the ratio you observed when counting the corn kernels. If your calculated χ² value is greater than 3.84, the difference between observed and expected values is considered significant. If it is less than 3.84, the difference is not significant.
+
+What degrees of freedom should be used for this analysis?
+
+Is your χ² value greater than or less than 3.84?
+
+Based on your chi-square results, how do your observed data compare to the predicted values?
+
+**Dihybrid chi-squared testing.**
+
+**Using Chi-Square in a Dihybrid Cross**
+
+**Example: 9:3:3:1 Ratio**
+
+**Step 1: Observed Data**
+
+- Round Yellow = 190
+
+- Round Green = 65
+
+- Wrinkled Yellow = 40
+
+- Wrinkled Green = 25\
+    Total = 320
+
+**Step 2: Expected Values**
+
+- 9/16 × 320 = 180
+
+- 3/16 × 320 = 60
+
+- 3/16 × 320 = 60
+
+- 1/16 × 320 = 20
+
+**Step 3: Calculate Chi-Square**
+
+χ2= ([190−180]{.underline})^2^ +([65−60)]{.underline} ^2^ +([40−60]{.underline}) ^2^ +([25−20]{.underline}) ^2^ = (0.56+0.42+6.67+1.25) = 8.90
+
+> 180 60 60 20
+
+**Step 4: Degrees of Freedom**
+
+**df = n - 1**
+
+df=4−1=3df = 4 - 1 = 3
+
+**Step 5: Interpretation**
+
+**Critical value** (df = 3, p = 0.05) = **7.81**
+
+Since: 8.90 \> 7.81 (the Critical Value or cutoff point)
+
+![](images/lab11/fig-03.jpg "chi"){width="4.3524584426946635in" height="2.459139326334208in"}
+
+A table of chi-square critical values for right-tailed tests with degrees of freedom 1 through 4. Rows correspond to degrees of freedom (1, 2, 3, 4). Columns represent several significance levels ranging from 0.90 to 0.01. Values increase as either the degrees of freedom, or the level of significance becomes more stringent.
+
+**Figure 11.3.** Chi square goodness fit table. Image from the biologycorner.com
+
+![Static image](images/lab11/fig-04.png){width="4.736978346456693in" height="2.561550743657043in"}
+
+A chi-square distribution curve with 3 degrees of freedom is shown. The curve starts high on the left and gradually decreases to the right. A vertical line marks the critical value at **7.81**, representing the cutoff for a significance level of p = 0.05. The calculated chi-square value is also positioned at **7.81**, right at this cutoff line. This location indicates the result lies at the boundary of the 5% rejection region. Values beyond this line would fall outside the 95% confidence range, suggesting the results are significant, while values at or below the line are borderline or not significant.
+
+**Figure 11.4.** Plot of chi-squared distribution and the calculated chi-squared value.
+
+**Conclusion:**\
+The difference is **significant**. The observed data do not fit the expected 9:3:3:1 ratio.
+
+**Key Rule**
+
+- If χ² is **less than** the critical value\
+    → Differences are due to chance\
+    → Accept the hypothesis
+
+- If χ² is **greater than** the critical value\
+    → Differences are significant\
+    → Reject the hypothesis
+
+**Important Points**
+
+- Real data rarely matches expected ratios exactly
+
+- Larger sample sizes improve accuracy
+
+- Experimental error may affect results
+
+- Chi-square does not prove the hypothesis correct; it only tests if the data are consistent with it
+
+**Summary**
+
+- Punnett squares predict expected ratios
+
+- Chi-square evaluates how well data match predictions
+
+- Monohybrid crosses use fewer categories (df = 1)
+
+- Dihybrid crosses involve more variation (df = 3)
+
+- Corn kernel data provides real-world application of genetic principles
+
+**Part 2: Dihybrid Cross (9:3:3:1 Ratio)**
+
+**Applying Chi-Square to Student Generated Corn Ear Data**
+
+Now you are going to create your own data to analyze **inheritance patterns in corn ears**, where each kernel stands for an offspring.
+
+Common traits:
+
+- Kernel color: Purple vs white
+
+    - Purple is dominant
+
+- Kernel texture: Round vs crinkled
+
+    - Round is dominant
+
+**\
+**![](images/lab11/fig-05.jpg){.no-invert width="4.129180883639545in" height="2.5345308398950133in"}
+
+Photograph of an ear of corn showing four distinct kernel phenotypes arranged across the cob. The kernels vary in both color and texture. Category A shows purple, smooth kernels; Category B shows purple, shrunken kernels; Category C shows yellow, smooth kernels; and Category D shows yellow, shrunken kernels. The differences illustrate combinations of two traits: kernel color (purple vs. yellow) and kernel shape (smooth vs. shrunken). Biology corner.com, ND, CC SA By 4.0
+
+**Figure 11.5.** Picture of a dihybrid ear of corn having two traits, kernel color, and texture. Image from the biologycorner.com
+
+**Dihybrid Corn Example**
+
+Students count:
+
+- Purple round **(PR)**
+
+- Purple wrinkled **(Pr\*)**
+
+- Yellow round **(p\*R)**
+
+- Yellow wrinkled **(p\*r\*)**
+
+Expected ratio: 9:3:3:1
+
+**Process:**
+
+1.  Count total number of kernels from 7 rows
+
+2.  Expect a 9:3:3:1 ratio
+
+3.  Calculate expected values
+
+4.  Perform chi-square test
+
+**Chi-squared calculations**
+
+Steps:
+
+1.  Calculate expected values
+
+2.  Compute χ²
+
+3.  Compare to critical value
+
+4.  Decide if inheritance follows Mendelian expectations
+
+5.  Interpretation of Results
+
+**Chi-Square Worksheet (Guided Calculations)**
+
+**Step 1: Data collected for the Chi-square calculations**
+
+**Table 11.5. Data Collected from 7 Rows of Corn**
+
++--------------------+------------+---------+----------+-------+-------+-------+-------+-------+
+|                    |            | **Row** |          |       |       |       |       |       |
++:==================:+:==========:+:=======:+:========:+:=====:+:=====:+:=====:+:=====:+:=====:+
+|                    |            | **1**   | **2**    | **3** | **4** | **5** | **6** | **7** |
++--------------------+------------+---------+----------+-------+-------+-------+-------+-------+
+| > **Pheno t ypes** | **PR**     |         |          |       |       |       |       |       |
++--------------------+------------+---------+----------+-------+-------+-------+-------+-------+
+|                    | **Pr\***   |         |          |       |       |       |       |       |
++--------------------+------------+---------+----------+-------+-------+-------+-------+-------+
+|                    | **p\*R**   |         |          |       |       |       |       |       |
++--------------------+------------+---------+----------+-------+-------+-------+-------+-------+
+|                    | **p\*r\*** |         |          |       |       |       |       |       |
++--------------------+------------+---------+----------+-------+-------+-------+-------+-------+
+
+**Step 2: Calculate Chi-Square Components**
+
+**Table11.6. Chi-square Calculation Data**
+
++---------------------+------------------+--------------+-------------------+----------+----------------------+
+| **Phenotype**       | **Observed (O)** | **Expected** | **Deviation (D)** | **D^2^** | **D^2^/E**           |
+|                     |                  |              |                   |          |                      |
+|                     |                  | **(E)**      | **D = (O-E)**     |          |                      |
++=====================+==================+==============+===================+==========+======================+
+| **Purple round**    |                  |              |                   |          |                      |
++---------------------+------------------+--------------+-------------------+----------+----------------------+
+| **Purple wrinkled** |                  |              |                   |          |                      |
++---------------------+------------------+--------------+-------------------+----------+----------------------+
+| **Yellow round**    |                  |              |                   |          |                      |
++---------------------+------------------+--------------+-------------------+----------+----------------------+
+| **Yellow wrinkled** |                  |              |                   |          |                      |
++---------------------+------------------+--------------+-------------------+----------+----------------------+
+| **Total**           |                  |              |                   |          |                      |
++---------------------+------------------+--------------+-------------------+----------+----------------------+
+|                     |                  |              |                   |          | Sum of all D2/E = c2 |
+|                     |                  |              |                   |          |                      |
+|                     |                  |              |                   |          | **c2 =**             |
++---------------------+------------------+--------------+-------------------+----------+----------------------+
+
+**Step 3: Calculate Chi-Square Value: *χ*^2^ = Σ \[(O -- E) ²\] / E}** = \_\_\_\_\_\_
+
+**Step 4: Degrees of Freedom:** df = categories − 1 = \_\_\_\_\_\_
+
+**Step 5: Interpretation**
+
+Compare your value to **7.81** (p = 0.05, df = 3)
+
+Conclusion (circle one) and explain your reasoning.
+
+- Accept hypothesis
+
+<!-- -->
+
+- Reject hypothesis
+
+Explain how it compares to the cutoff point
+
+- Does your data support Mendelian inheritance? What does this mean biologically?
+
+**Discussion**
+
+Address the following:
+
+1.  Why do observed values differ from expected?
+
+2.  Was the difference significant?
+
+3.  What sources of error may have affected results?
+
+4.  How could the experiment be improved?
+
+## **Post-Lab Activities**
+
+**A. Multiple Choice Questions**
+
+1.  If χ² is greater than the critical value, you:
+
+    - A. Accept the null hypothesis
+
+    - B. Reject the null hypothesis
+
+    - C. Ignore the data
+
+    - D. Recount samples
+
+2.  The critical value depends on:
+
+    - A. Sample color
+
+    - B. Degrees of freedom
+
+    - C. Number of kernels only
+
+    - D. Observed data
+
+**Short Answer Questions**
+
+1.  Why might the observed data differ slightly from expected ratios in real experiments?
+
+2.  Explain what it means to "fail to reject the null hypothesis" in this lab.
+
+3.  How would your conclusion change if χ² exceeded the critical value?
+
+4.  What biological factors could cause large deviations from expected ratios?
+
+5.  Why is chi-square analysis important in genetic studies?
+
+**\
+**
+
+**Additional Learning Resources:**
+
+- **Watch** these videos to learn more about these critical, introductory concepts of corn genetics listed above.
+
+- **Chi Square Review**
+
+    - [**[Don\'t FEAR Chi Square! A Guide for AP Bio]{.underline}**](https://www.youtube.com/watch?v=Yrul3Jl2mVU)
+
+> **Don\'t FEAR Chi Square! A Guide for AP Bio Students,** [[\@sciencemusicvideos](https://www.youtube.com/@sciencemusicvideos/shorts)]{.underline}
+>
+> A complete and student friendly discussion of how to solve a Chi Square problem
+
+- **<https://youtu.be/HKDqlYSLt68?si=MPTSQYFcudMJvkZ_>**
+
+> **Chi Square Test**, The Organic Chemistry Tutor, (7 minutes)
+>
+> This statistics video tutorial provides a basic introduction into the chi square test. It explains how to use the chi square distribution to perform a goodness of fit test to decide whether to accept or reject the null hypothesis.
+
+- **Corn Lab**
+
+    - [**[https://youtu.be/D9956-GWOkA?si=AqsCbES_gWVWwFN2]{.underline}**](https://youtu.be/D9956-GWOkA?si=AqsCbES_gWVWwFN2)
+
+> By Sixth Form Biology, **Chi Squared and the Corn Cobs (14 minutes)**
+>
+> A good step by step demonstration of the application of Chi Square in the corn lab.
+
+- **[<https://youtu.be/12Vcf4l_E6s?si=aigMtOuznSlPk3pk>]{.underline}**
+
+> **By** [[Christan Fry.](https://www.youtube.com/@christanfry9763)]{.underline} **bio 2 chi square corn lab (9 minutes)**
+>
+> A review of how a corn genetics lab could be approached and completed.
+
+- [**[https://youtu.be/OlKtfoy6V5w?si=uujzoMVOjtaD2o0o]{.underline}**](https://youtu.be/OlKtfoy6V5w?si=uujzoMVOjtaD2o0o)
+
+> By Elements of Biology, **Lab_MaizeGenetics, (**29 minutes)
+>
+> A comprehensive explanation of corn biology and genetics and chi square testing.
+
+## **Appendix: Corn Genetics and Chi-Square Testing Terms**
+
+  -------------------------------------------------------------------------------------------------------------------------------------
+  **Term**                        **Definition**
+  ------------------------------- -----------------------------------------------------------------------------------------------------
+  Allele                          Different forms of a gene inherited from each parent.
+
+  Chi-Square (χ²)                 A statistical test used to compare observed and expected data.
+
+  Critical Value                  The cutoff value used to determine if results are statistically significant.
+
+  Degrees of Freedom (df)         The number of independent categories used in a chi-square test, calculated as categories minus one.
+
+  Dihybrid Cross                  A genetic cross involving two traits.
+
+  Dominant                        An allele that is expressed when present, even if only one copy exists.
+
+  Expected Ratio                  The predicted proportion of phenotypes based on Mendelian genetics.
+
+  Genotype                        The genetic makeup (allele combination) of an organism.
+
+  Heterozygous                    Having two different alleles for a trait.
+
+  Homozygous                      Having two identical alleles for a trait.
+
+  Hypothesis                      A testable explanation or prediction about a scientific observation.
+
+  Law of Independent Assortment   Mendel's principle that alleles of different genes are inherited independently.
+
+  Law of Segregation              Mendel's principle that allele pairs separate during gamete formation.
+
+  Monohybrid Cross                A genetic cross involving a single trait.
+
+  Null Hypothesis                 The assumption that observed differences are due to chance.
+
+  Observed Data                   The actual results were collected during an experiment.
+
+  P-value                         The probability that observed differences are due to chance.
+
+  Pedigree                        A diagram used to track inheritance patterns in families.
+
+  Phenotype                       The observable traits of an organism.
+
+  Punnett Square                  A diagram used to predict genetic outcomes of crosses.
+
+  Ratio                           A comparison of quantities, often used to describe genetic outcomes.
+
+  Recessive                       An allele expressed only when two copies are present.
+
+  Significance Level              The threshold (commonly 0.05) used to determine statistical significance.
+
+  Test Statistic                  A calculated value (like chi-square) used to evaluate a hypothesis.
+  -------------------------------------------------------------------------------------------------------------------------------------

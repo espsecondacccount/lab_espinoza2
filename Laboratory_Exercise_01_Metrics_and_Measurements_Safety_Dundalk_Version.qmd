@@ -1,0 +1,871 @@
+# **Laboratory Safety and Measurement**
+
+## **Introduction: Laboratory Safety and Measurement**
+
+Welcome to your first biology lab! Before you begin conducting experiments, it is essential to learn how to work safely and accurately in a laboratory setting. This lab will introduce you to the basic skills and habits that scientists use every day.
+
+In the first part of this lab, you will learn about **laboratory safety**. Even in an introductory biology lab, there are potential hazards such as chemicals, glassware, biological materials, and heat sources. Understanding how to recognize these risks---and how to respond to them---helps protecting you, your classmates, and your experiments. Following safety rules also ensure that your results are reliable and free from contamination. These safety practices are not only important in class but are also essential in real-world careers such as healthcare, research, and biotechnology.
+
+In the second part of this lab, you will focus on **scientific measurement**, which is a key skill in all areas of science. You will learn how to use the **metric (SI) system**, the standard system used by scientists worldwide. You will practice measuring length, mass, and volume using common laboratory tools such as rulers, balances, graduated cylinders, and pipettes. You will also learn how to convert between units, record data correctly, and organize your results.
+
+Finally, you will explore how scientists evaluate data by learning the difference between **accuracy** (how close a measurement is to the true value) and **precision** (how consistent repeated measurements are). You will also practice calculating percent error and displaying your data using graphs.
+
+Together, these skills---working safely, measuring carefully, and recording data accurately---form the foundation for all future lab work. Mastering them now will help you succeed in this course and prepare you for more advanced scientific investigations.
+
+**Laboratory Safety and Measurement Objectives**
+
+**By the end of this laboratory unit, students will be able to:**
+
+> **A. Laboratory Safety Knowledge**
+
+1.  Identify common laboratory hazards like chemical, biological, physical, and equipment.
+
+2.  Explain the importance of laboratory safety in preventing injuries, ensuring valid results, and preparing for workplace environments.
+
+3.  Describe proper laboratory attire and personal protective equipment (PPE) and explain how each protects against specific hazards.
+
+> **B. Laboratory Safety Skills**
+
+1.  Demonstrate safe laboratory behaviors, including proper handling of materials, maintaining clean workspaces, and following instructions.
+
+2.  Apply correct emergency procedures, including responding to chemical spills and eye or skin exposure.
+
+3.  Properly dispose of laboratory waste, including glass, biological materials, and chemical substances.
+
+> **C. Scientific Measurement Skills**
+
+1.  Identify and use standard SI (metric) units for length, mass, volume, and temperature.
+
+2.  Perform accurate metric unit conversions using appropriate prefixes (kilo-, centi-, milli-, micro-).
+
+3.  Use laboratory instruments correctly, including rulers, balances, graduated cylinders, and pipettes.
+
+> **D. Data and Scientific Reasoning**
+
+1.  Record and report data accurately, including correct units, labels, and appropriate precision.
+
+2.  Differentiate between accuracy and precision and evaluate measurements based on these concepts.
+
+3.  Analyze measurement error and identify potential sources of error in laboratory procedures.
+
+> **E. Professional and Scientific Practice**
+
+1.  Demonstrate responsibility and accountability in a laboratory setting by following safety guidelines and maintaining appropriate conduct.
+
+2.  Explain how laboratory safety practices translate to real-world careers in healthcare, research, and biotechnology.
+
+## **Introduction to Laboratory Safety**
+
+**Purpose**
+
+Laboratory safety is essential for protecting yourself, your classmates, and your experiments. Even in introductory biology labs, hazards such as chemicals, glassware, biological materials, and heat sources are present.
+
+**Why This Matters (Lab and Workplace)**
+
+- Prevents injuries such as burns, cuts, and exposure to harmful materials
+
+- Ensures accurate experimental results (no contamination or errors)
+
+- Builds professional habits required in healthcare, research, and laboratory jobs
+
+**Example**
+
+If you contaminate a microbial sample by touching it without gloves, results become invalid and unusable. In a workplace lab, this could lead to incorrect diagnoses or product failure.
+
+## **Pre-Lab Activity 1.1: Questions**
+
+**Multiple Choice**
+
+1.  Why is lab safety important?\
+    A. Saves time\
+    B. Prevents injury and ensures accurate results\
+    C. Reduces workload\
+    D. Makes lab easier
+
+2.  Which footwear is acceptable?\
+    A. Sandals\
+    B. Closed-toe shoes\
+    C. Flip-flops\
+    D. Open-toe shoes
+
+3.  What is a common lab hazard?\
+    A. Food\
+    B. Chemicals\
+    C. Chairs\
+    D. Paper
+
+**Short Answer**
+
+4.  Why must hair be tied back in the lab?
+
+5.  What could happen if you do not follow safety rules?
+
+**General Safety Review**\
+
+## **Section 1.1: Common Laboratory Hazards**
+
+**Introduction**
+
+Even basic biology labs contain hazards that can cause injury if proper precautions are not followed.
+
+**Types of Hazards**
+
+- Chemicals (toxins, irritants)
+
+- Sharp objects (glassware, pipettes)
+
+- Biological materials (specimens, fluids)
+
+- Heat and electrical equipment
+
+**Examples**
+
+- Breaking a glass slide can cut your hand
+
+- Hot plates can cause burns if touched incorrectly
+
+- Preserved specimens may contain irritating chemicals
+
+## **Section 1.2: Proper Clothing and Personal Preparation**
+
+**Introduction**
+
+Clothing and preparation protect you before accidents occur.
+
+**Required Clothing**
+
+- Closed-toe, closed-heel shoes
+
+- Long pants covering legs
+
+- Shirt covering torso and shoulders
+
+- Hair tied back
+
+**Not Allowed**
+
+- Sandals, flip-flops, open shoes
+
+- Shorts or exposed legs
+
+- Loose sleeves or dangling items
+
+**Examples**
+
+- A chemical spill on exposed skin can cause irritation or burns
+
+- Loose hair may catch fire or fall into chemicals
+
+## **Section 1.3**
+
+**Introduction**
+
+PPE is your direct barrier against hazards.
+
+**Required PPE**
+
+- Safety goggles (ANSI-approved)
+
+- Gloves (when handling biological or chemical materials)
+
+- Lab coat (recommended)
+
+**Examples**
+
+- Goggles prevent chemicals from entering eyes
+
+- Gloves prevent exposure to biological materials
+
+## **Section 1.4: Safe Lab Behavior**
+
+**Introduction**
+
+Safe behavior reduces accidents for everyone in the lab.
+
+**Rules**
+
+- No eating or drinking
+
+- No running or horseplay
+
+- Keep hands away from face
+
+- Treat all materials as potentially hazardous
+
+**Examples**
+
+- Eating in the lab could expose you to chemicals
+
+- Running could cause spills or broken glass
+
+## **Section 1.5: Emergency Procedures**
+
+**Introduction**
+
+Knowing what to do immediately can prevent severe injury.
+
+**Chemical Splash (Face with Goggles)**
+
+- Do NOT remove goggles
+
+- Go to eyewash station immediately
+
+- Flush for at least 15 minutes
+
+- Notify instructor
+
+**Chemical Splash (Eyes)**
+
+- Use eyewash immediately
+
+- Hold eyes open
+
+- Flush for at least 15 minutes
+
+**Examples**
+
+- Rapid flushing can prevent permanent eye damage
+
+- Delaying response increases injury severity
+
+## **Section 1.6: Waste Disposal and Cleanup**
+
+**Introduction**
+
+Proper disposal protects people and the environment.
+
+**Guidelines**
+
+- Dispose of biohazard materials properly
+
+- Use broken glass containers
+
+- Never leave spills unattended
+
+- Clean lab benches before leaving
+
+**Example**
+
+Improperly discarded glass can injure custodial staff.
+
+## **Section 1. 7: Hand Washing and Hygiene**
+
+**Introduction**
+
+Hygiene prevents contamination and illness.
+
+**Key Rule**
+
+- Wash hands for at least 30 seconds before leaving lab
+
+**Example**
+
+Failure to wash hands may spread biological contaminants outside the lab.
+
+**Measurement and the Metric System**
+
+**Learning Objectives**
+
+By the end of this lab, students will be able to:
+
+1.  Identify the common International System of Units (SI) used in biology.
+
+2.  Explain why the SI system is preferred over the imperial system in science.
+
+3.  Perform conversions between metric units using the following prefixes: k-, d-, c-, m- and µ-.
+
+4.  Perform measurements of length, mass, and volume using proper scientific equipment.
+
+5.  Record and report experimental data using correct metric units.
+
+6.  Distinguish between accuracy and precision in laboratory measurements.
+
+7.  Record data on charts to include proper units and labels.
+
+**Prelab Activity 1.1:**
+
+**Students should complete these questions before coming to the lab.**
+
+1.  What is the SI base unit for length, mass, and volume commonly used in biology?
+
+2.  How many milliliters are in one liter?
+
+3.  What metric prefix stands for one thousandth of a base unit?
+
+4.  Why is the metric system easier to use than the imperial system in science?
+
+5.  Which unit would be most appropriate for measuring the size of a cell, and why?
+
+6.  What measuring device would you use to measure mass in a laboratory?
+
+7.  Explain the difference between accuracy and precision.
+
+**Background**:
+
+Scientists use scientific methods to understand the natural world. An important aspect of the scientific process is collecting and analyzing data from observations and experiments. Two methods of measuring and recording data have been commonly used - the Imperial and the Metric System. The Imperial System uses units such as inches and pounds while the Metric System, a decimal-based system, uses units such as meters, liters, and grams. Because of its ease of use, the metric system is more widely used within the modern scientific community. The universal "language" of modern science is based on the metric system and learning to use it is the main purpose of this lab.
+
+**Part 1: Introduction to Metric System**
+
+Work conducted in science laboratories requires a functional understanding of the metric system, which serves as the standard system of measurement in scientific research. The metric system employs standardized, decimal-based units to measure length, mass, and volume, ensuring that measurements are precise, reproducible, and universally interpretable. Appropriate laboratory instruments are selected based on the quantity being measured; for example, balances are used to measure mass in grams, and graduated cylinders are used to measure liquid volume in milliliters.
+
+The metric system is built upon a set of base units commonly used in biology. The meter (m) is the standard unit for measuring length; the liter (L) is used to measure volume, and the gram (g) is used to measure mass. Temperature in biological laboratories is typically measured in degrees Celsius (°C). All recorded measurements must include both a numerical value and the proper unit. For example, a measurement of 2 m indicates a length that is twice the base unit of length, the meter. Standard unit symbols and abbreviations are allowed and should be used consistently when recording data.
+
+A primary advantage of the metric system is the ease with which units can be converted. Because the system is based on powers of ten, conversions involve multiplication or division by 10 or multiples of 10. For example, one decameter is equal to ten meters, and one kilometer is equal to one thousand meters. This base ten structure simplifies calculations, reduces the likelihood of errors, and makes the metric system especially well-suited for scientific measurements and laboratory applications.
+
+**Base Units of Measure**
+
+- Length: meter (m)
+
+- Mass: gram g)
+
+- Volume: liter (L)
+
+- Time: seconds (s)
+
+- Temperature: degree Celsius (^o^C)
+
+**Table 1.1 Metric Prefixes**
+
++-------------+-------------+------------------------+-------------------------+
+|             |             |                        |                         |
++=============+=============+========================+=========================+
+| **Prefix**  | **Unit**    | **Multiplier**         | **Scientific Notation** |
++-------------+-------------+------------------------+-------------------------+
+| **Kilo-**   | k           | 1,000                  | 10^3^                   |
++-------------+-------------+------------------------+-------------------------+
+| **Hecto-**  | h           | 100                    | 10^2^                   |
++-------------+-------------+------------------------+-------------------------+
+| **Deca-**   | da          | 10                     | 10^1^                   |
++-------------+-------------+------------------------+-------------------------+
+| **One**     | base        | 1                      | 10                      |
+|             |             |                        |                         |
+|             | (m, L, g)   |                        |                         |
++-------------+-------------+------------------------+-------------------------+
+| **Deci-**   | d           | 0.1 = 1/10             | 10^-1^                  |
++-------------+-------------+------------------------+-------------------------+
+| **Centi-**  | c           | 0.01 = 1/100           | 10^-2^                  |
++-------------+-------------+------------------------+-------------------------+
+| **Milli-**  | m           | 0.001 = 1/1,000        | 10^-3^                  |
++-------------+-------------+------------------------+-------------------------+
+| **Micro-**  | µ           | 0.000001 = 1/1,000,000 | 10^-6^                  |
++-------------+-------------+------------------------+-------------------------+
+
+**Table 1.2 Mnemonics to help memorize the metric prefixes**
+
++----------+----------+-----------+----------+-------------+-----------+---------------+----------+-------------+
+|          |          |           |          |             |           |               |          |             |
++==========+==========+===========+==========+=============+===========+===============+==========+=============+
+| Mnemonic | **K**ing | **H**enry | **D**oes | **U**sually | **D**rink | **C**hocolate | **M**ilk | **M**ondays |
++----------+----------+-----------+----------+-------------+-----------+---------------+----------+-------------+
+| Prefix   | Kilo-    | Hecto-    | Deca-    | Base units  | Deci-     | Centi-        | Milli-   | Micro       |
++----------+----------+-----------+----------+-------------+-----------+---------------+----------+-------------+
+| unit     | k        | h         | da       | m, L, g     | d         | c             | m        | µ           |
++----------+----------+-----------+----------+-------------+-----------+---------------+----------+-------------+
+
+In Metric conversions, when you are converting a smaller unit to a larger unit, you move the decimal point to the left for the proper number of steps. Keep in mind each time you move the decimal point you are dividing by 10. When you are converting from a larger unit to a smaller, you will move the decimal point to the right. This means each time you move the decimal point you are multiplying by 10.
+
+**Steps for Converting Metric Units**
+
+1.  Write down the number you are converting, for example (100 cm). Then enter the decimal point. It is always right after the ones place to the right of the number.
+
+**100 = 100.**
+
+2.  If you want to convert 100 cm to meters (m) you will now look at your chart and determine how many "steps" you must move the decimal to the right or left. From centimeter to meters, you must take 2 steps to the left. That means you must move your decimal two places to the left.
+
+3.  **100. cm = 1.00 meters**
+
+**Lab Activity .11: Metric Conversion Practice**
+
+Using the steps above, complete the following problems:
+
+1.  50 mm = \_\_\_\_\_\_\_\_ cm
+
+2.  50 cm = \_\_\_\_\_\_\_\_\_ km
+
+3.  700 mL = \_\_\_\_\_\_\_\_\_ L
+
+4.  30 m = \_\_\_\_\_\_\_\_\_\_ µm
+
+5.  3 dm = \_\_\_\_\_\_\_\_\_\_\_\_ m
+
+6.  15 kg = \_\_\_\_\_\_\_\_\_\_\_\_ cg
+
+7.  55 L = \_\_\_\_\_\_\_\_\_\_\_\_\_ mL
+
+8.  52 mg = \_\_\_\_\_\_\_\_\_\_\_\_ µg
+
+**Lab Activity 1.2: Measuring Using the Metric System**
+
+i.  **Taking Linear Measurements with a Ruler**
+
+**Figure 1.1:** Metric ruler displays measurements alongside imperial units.
+
+![](images/lab01/fig-01.png)
+
+Image of a metric ruler displaying centimeter and millimeter markings, with numbered intervals and smaller subdivisions used to measure length accurately.
+
+Figure 1. Example of a metric ruler. By Russetburbank - Own work, CC BY-SA 4.0.
+
+The fundamental unit of length in the metric system is the meter (m). In this laboratory exercise, length measurements will be made using centimeter (cm) rulers. As illustrated on a meter stick or metric ruler, one meter is equal to 100 centimeters (cm). When examining a metric ruler, each centimeter is subdivided into smaller intervals. Between each numbered centimeter marking, there are ten equally spaced hatch marks, each being one millimeter (mm). Therefore, ten millimeters are equal to one centimeter. Familiarity with these scale divisions is essential for accurately measuring and recording length in biological laboratory experiments.
+
+**Materials**
+
+- Rulers
+
+  - 4-5 objects of various sizes
+
+**Procedure**
+
+1.  Using a centimeter ruler, record the length, width, and height, in centimeters or mm, as directed, of each object provided to you by your instructor.
+
+2.  Record your results in **Table 3**.
+
+**Results**
+
+Record the measurements in the Table 1.3 below:
+
+**Table 1.3 Linear Measurements and Unit Conversions**
+
++------------------------+-------------------+------------------+-------------------+
+| **Object**             | > **Length (cm)** | > **Width (cm)** | > **Height (mm)** |
++:======================:+===================+==================+===================+
+| **Black metal object** |                   |                  |                   |
++------------------------+-------------------+------------------+-------------------+
+| **Storage bins**       |                   |                  |                   |
++------------------------+-------------------+------------------+-------------------+
+| **Test tube rack**     |                   |                  |                   |
++------------------------+-------------------+------------------+-------------------+
+| **Your Lab Bench**     |                   |                  |                   |
++------------------------+-------------------+------------------+-------------------+
+| **Glovebox**           |                   |                  |                   |
++------------------------+-------------------+------------------+-------------------+
+
+**Lab Activity 1.3: Taking Mass Measurements with an Electronic Balance**
+
+Weight measurements in science are also expressed in metric units. The basic unit is the gram (g). The electronic balances you will be using today are gram balances. The model you will be using will accurately measure 0.01 grams. There are 1000 grams in a kilogram. One of the most common units used in labs is the milligram (mg). There are 1000 milligrams in a gram. If you need a very small amount of something, you measure it in micrograms (µg). There are 10^6^ µg in a gram. Some conversions are shown below:
+
+**1000 g = 1 kg**
+
+**1 g = 1000 mg**
+
+**1 g = 1,000,000 µg (10^6^ µg)**
+
+**1 mg= 1000 µg (10^3^ µg)**
+
+**Materials**
+
+- Gram balance
+
+- Objects used in the earlier activity
+
+**Procedure**
+
+1.  Press the on button and wait for the balance to display zeros on screen.
+
+2.  If the screen does not display zeros, press the "zero" or "tare" button.
+
+3.  Once the machine displays zeros (0.00 g), place your object on the center of the platform.
+
+4.  Wait for the scale to achieve a stable reading (numbers are not fluctuating).
+
+5.  Record your mass in grams in Table 1.4 for each object starting from smallest to largest.
+
+**Results**
+
+Record your results in table 1.4 as grams (g) and then convert those masses to kg and mgs.
+
+**Table 1.4. Weight Measurements and Unit Conversions**
+
++------------------------+---------------+---------------+---------------+
+| **Object**             | **Mass (g)**  | **Mass (kg)** | **Mass (mg)** |
++:======================:+:==============+:==============+:==============+
+| **Black metal object** |               |               |               |
++------------------------+---------------+---------------+---------------+
+| **Test tube**          |               |               |               |
++------------------------+---------------+---------------+---------------+
+| **250 ml beaker**      |               |               |               |
++------------------------+---------------+---------------+---------------+
+| **Weigh boat**         |               |               |               |
++------------------------+---------------+---------------+---------------+
+| **your cell phone**    |               |               |               |
++------------------------+---------------+---------------+---------------+
+
+**Lab Activity 1.4: Volumetric Measurements**
+
+The metric unit for volume is the **Liter** (**L**). There are 1000 milliliters (mL) in one liter. Another common unit in volume is the microliter (µL). There are 10^6^ µL in one liter and 1000 µL in one milliliter. Some common conversions are shown below:
+
+**1 L = 1000 mL**
+
+**1 L = 1,000,000 µL (10^6^ µL)**
+
+**1 ml= 1000 µL (10^3^ µL)**
+
+You will need to become familiar with the diverse types of instrumentation and glassware that you will be using throughout this semester. Today, we will focus on glassware and devices that measure larger volumes of liquid. You will also decide when a particular device is appropriate to use, based on the volume that you are dispensing. The types of measuring devices are quite different if you want to measure and dispense a liter versus a milliliter!
+
+**Graduated Cylinder**
+
+![](images/lab01/fig-02.png){.no-invert}
+
+Image showing four graduated cylinders of different capacities (10 mL, 25 mL, 50 mL, and 100 mL), each with measurement markings and narrow cylindrical shapes used for measuring liquid volumes.
+
+**Figure 1.2.** Several types of graduated cylinders: 10ml, 25ml, 50ml, and 100ml. Praphai Donphaimueang - Own work, 15 March 2016, CC BY-SA 4.0.
+
+You will use this to dispense large volumes that are more than 10 mL. You will be using various size graduated cylinders, ranging from 10mL -- 2000 mL (2L), in this lab. The volume of fluid in a graduated cylinder is measured by reading the bottom of the **meniscus** or the curved upper surface of the fluid in the graduated cylinder (red arrow)
+
+**Lab Activity 1.5: Serological Pipettes:**
+
+![](images/lab01/fig-03.png){.no-invert}
+
+**Figure 1.3.** Examples of Serological Pipets, By Paweena.S - Own work, CC BY-SA 4.0. Image showing examples of serological pipettes, long transparent tubes with graduated markings, designed for measuring and transferring specific volumes of liquid using a pipette pump.
+
+These pipettes accurately dispense volumes of 1mL to 10mL and can be used for volumes up to 50 mL. You will be using mostly 1mL and 10mL serological pipettes in this class.
+
+**Reading a Meniscus**
+
+When measuring liquid volume in a pipette or graduated cylinder, it is important to read the **meniscus**, the curved surface of the liquid. Most liquids (like water) form a **concave meniscus**, meaning the surface curves downward.
+
+To obtain a correct measurement:
+
+- Position your eyes **level with the liquid surface** to avoid parallax errors.
+
+- Read the measurement at the **lowest point of the meniscus** (the bottom of the curve) for those liquids that form a concave meniscus. For liquids that form a **convex meniscus** (such as mercury), the measurement should be read at the **top of the curve**.
+
+- Ensure the instrument is **upright on a flat surface,** and the liquid is still.
+
+Careful alignment and consistent technique are essential for precise volume measurements.
+
+![](images/lab01/fig-04.png)
+
+**Figure 1.4:** Demonstration on how to read a meniscus properly. By Reading_the_meniscus.png: User:Jleedevderivative work: Rehua (talk) - This file was derived from: Reading the meniscus.png: CC BY-SA 3.0, [[https://commons.wikimedia.org/w/index.php?curid=18062727]{.underline}](https://commons.wikimedia.org/w/index.php?curid=18062727)
+
+**Materials**
+
+- 100 ml beaker
+
+- Distilled H20
+
+- 50 ml graduated cylinder
+
+- Gram scale
+
+- 1- and 10-ml serological pipettes
+
+- 1 large and 1 small pipette pump
+
+- 1mL microcentrifuge tubes
+
+**Procedure**
+
+**Graduated Cylinder Measurements**
+
+1.  Obtain a 100 mL beaker. This is the container you will use to weigh your water. It is not what you will use to measure in this experiment.
+
+2.  Place the beaker on the balance and tare it.
+
+3.  The **target** amount of water you will be measuring using a graduated cylinder is 42 mL. This has been recorded in Table 5.
+
+4.  Pour 42 mL of water into a 50 mL graduated cylinder. Be sure to read from the bottom of the meniscus.
+
+5.  Pour the 42 mL from the graduated cylinder into the tared beaker.
+
+6.  Determine the weight of the water and record as "**Weight of Water."**
+
+7.  Convert this weight to mL. Water has a density of 1g/mL, therefore the number of g= number of mL (e.g. 50 g = 50 mL). Record this number as "**Actual Volume Dispensed**."
+
+8.  Calculate the **% error** for each of your measurements as follows:
+
+$$\text{Percentage Error} = \dfrac{|\text{Measured Value} - \text{True Value}|}{\text{True Value}} \times 100$$
+
+9.  If you are not within an error range of +/- 5% then try again.
+
+10. **Note:** Percent error is always reported as an absolute value, so no negative sign is included. For example, a calculated value of −5% is reported as **5% error**.
+
+**Lab Activity 1.6: Serological Pipette Measurements**
+
+1.  Dry the 100 mL beaker you used previously, with a dry paper towel. Tare it.
+
+2.  Get a **10 mL serological pipette** and its pipette pump. Insert the blunt end of the pipette into the pipette pump. Use the dial to draw 6.6 mL of deionized water into the pipet from a beaker filled with water.
+
+3.  Dispense the water into the tared beaker, dialing the pump in the opposite direction. To get the last bit out of the pipet, quickly dial one way then the other.
+
+4.  Determine the weight of the water in the beaker. If you accurately dispensed 6.6 mL; the weight difference should be close to 6.6 g. Record, it as "**Weight of Water**."
+
+5.  Convert the weight to mL and record as "**Actual Volume Dispensed"**
+
+6.  Calculate the % error as described in the earlier section and record on Table 1.5.
+
+7.  If you are not with in an error range of +/- 5% then try again
+
+8.  Repeat steps 2-8 with a **1 ml serological pipette** to dispense 0.6 ml of water into a tared microcentrifuge tube.
+
+**Results**
+
+**Table 1.5** Comparison of Target, Actual Volumes and Percent Error Dispensed Using Different Measurement Devices
+
++------------------------------+-------------+----------------------------------+-------------------------+----------------------------------+-------------+
+|                              |             |                                  |                         |                                  |             |
++==============================+=============+==================================+=========================+==================================+=============+
+| **Device used**              | **Attempt** | **Target volume dispensed (ml)** | **Weight of Water (g)** | **Actual Volume Dispensed (mL)** | **% Error** |
++------------------------------+-------------+----------------------------------+-------------------------+----------------------------------+-------------+
+| **50 mL graduated cylinder** | trial #1    | 42                               |                         |                                  |             |
++------------------------------+-------------+----------------------------------+-------------------------+----------------------------------+-------------+
+| **50 mL graduated cylinder** | trial#2     | 42                               |                         |                                  |             |
++------------------------------+-------------+----------------------------------+-------------------------+----------------------------------+-------------+
+| **10 mL pipet**              | trial #1    | 6.6                              |                         |                                  |             |
++------------------------------+-------------+----------------------------------+-------------------------+----------------------------------+-------------+
+| **10 mL pipet**              | trial #2    | 6.6                              |                         |                                  |             |
++------------------------------+-------------+----------------------------------+-------------------------+----------------------------------+-------------+
+| **1 mL pipet**               | trial #1    | 0.6                              |                         |                                  |             |
++------------------------------+-------------+----------------------------------+-------------------------+----------------------------------+-------------+
+| **1 mL pipet**               | trial #2    | 0.6                              |                         |                                  |             |
++------------------------------+-------------+----------------------------------+-------------------------+----------------------------------+-------------+
+
+**Lab Activity 1.7: Accuracy and Precision**
+
+When making measurements, both precision and accuracy are extremely important. **Precision** of a measurement refers to the **closeness of repeated measurements or the reproducibility** of the measurement. Precision can be affected by the measuring instrument. If a student uses a thermometer calibrated to the nearest degree to measure the temperature of a beaker of water and a second student uses a thermometer that is calibrated to the nearest ten degrees for the same exercise, the reproducibility or precision of measurements will be greater for the student using the thermometer calibrated to the nearest degree. The thermometer with the greatest number of calibrations (smallest increments) is the most precise, and thus the reproducibility is greater. Accuracy, described as how close a measurement is to its true value, however, is dependent upon both the **precision of the measuring instrument** and the **technical skills** of the individual taking the measurement. You will perform an experiment to determine which instrument is most accurate and precise for measuring 10ml of liquid.
+
+**Materials**
+
+- 100 ml beaker
+
+- Distilled Water
+
+- 50 ml graduated cylinder
+
+- Gram scale
+
+- 10 ml serological pipette
+
+- Pipette pumps
+
+**Procedure**
+
+1.  Obtain a 100 mL beaker. Place the beaker on the scale and hit "tare." This will cancel the weight of the beaker.
+
+2.  Obtain a 50 mL beaker and use it to measure 10 mL of deionized water. Pour the measured 10 mL of water into the 100 mL beaker on the scale. Record the weight in grams in the Table below.
+
+3.  Convert this weight to mL. Record this number as "**Actual volume dispensed**."
+
+4.  Empty the beaker on the scale and dry it well with a dry paper towel. Place it back on the scale and tare.
+
+5.  Obtain a 50 mL graduated cylinder and measure 10 mL of deionized water. Pour the measured 10 mL of water into the 50 mL beaker on the scale. Record the weight (g) and volume (ml).
+
+6.  Obtain a 10 mL serological pipet and measure 10 mL of deionized water. Pour the measured 10 mL of water into the 50 mL beaker on the scale. Record the weight (g) and volume (ml).
+
+**Results**
+
+**Table 1.6: Volume, Weight, and Actual Volume Results:**
+
++----------------------------+---------------------------+---------------------------+----------------------------------+
+| > **Measuring Device**     | **Volume Dispensed (ml)** | > **Weight of Water (g)** | **Actual Volume Dispensed (ml)** |
++:==========================:+===========================+===========================+==================================+
+| > 100 ml beaker            |                           |                           |                                  |
++----------------------------+---------------------------+---------------------------+----------------------------------+
+| > 50 ml graduated cylinder |                           |                           |                                  |
++----------------------------+---------------------------+---------------------------+----------------------------------+
+| > 10 ml serological pipet  |                           |                           |                                  |
++----------------------------+---------------------------+---------------------------+----------------------------------+
+
+**Conclusion**
+
+Use your data and the questions below to write your conclusion below:
+
+1.  For the volume measurements, which glassware used to measure 10 mL was the most precise? Why?
+
+2.  Which measuring device was the least precise?
+
+3.  For the glassware used to measure 10 mL, which instrument was the most accurate?
+
+4.  Was the instrument that was most precise, the same one that is the most accurate? Why or why not?
+
+**Lab Activity 1.8: Graphing on an Excel Spreadsheet**
+
+1.  Open a blank MS Excel file. Save it using the **File** tab "**Save as"** choice. Name it, "Lab 1 Graph_your last name". Make sure you save it in a location on the computer hard drive that you remember.
+
+2.  Pick any cell on any column and type in **Amount of Water (ml).** On the next cell to the right type in
+
+> **Weight (g).**
+
+3.  Under the **Amount of water** column type in the volumes of water, whose weights were measured during the experiment recorded on Table 1.6 (independent variable). Under the **Weight** column, type in the corresponding weights measured. (see figure on top right)
+
+4.  Click on the **Insert** Tab on top of the page (see Figure 1.5)
+
+5.  Select all the cells with text or numbers in them (Press **Shift** and select all the cells while holding the shift button). With the cells selected click on **Recommended Charts** in the menu items (See Figure 1.5)
+
+![](images/lab01/fig-05.png)
+
+**Figure 1.5:** A screenshot showing data being entered into an Excel spreadsheet, with columns recording the volume and weight of water measured in a laboratory container.
+
+6.  A small window opens with two tabs on the top. Click the first one on the tight that says **All Charts** and pick **XY Scatter** and hit OK
+
+7.  The window will close, and a scatter plot graph will appear on the main Excel sheet (Fig. 1.7).
+
+8.  Click inside the graph box and three small open shows up to the right of the graph box.
+
+9.  Click on the green + sign and check on the boxes next to **Axis**, **Chart title, Axis titles,** and **Gridlines**. The rest of the boxes can stay unchecked.
+
+10. Rename the Axis tiles with **Amount of Water** (X-axis) and **Weight** (Y-axis). Rename the Chart tile to say, "**Volume-Weight Relationship**."
+
+11. Save the file (**Control + S**).
+
+![](images/lab01/fig-06.png){alt="A screenshot of a computer
+
+AI-generated content may be incorrect."}
+
+**Figure 1.6:** A screenshot showing multiple cells selected in an Excel spreadsheet, containing text and numbers. The top menu highlights the "Recommended Charts" choice, showing the step used to create a chart from the selected data.
+
+![](images/lab01/fig-07.png)
+
+**Figure 1.7:** A screenshot of an Excel chart window showing two tabs at the top. The "All Charts" tab is selected, and the XY (Scatter) chart option is chosen, with an OK button highlighted to create the chart.
+
+> **Post Lab Activity 1.1: Questions**
+>
+> Students must complete these questions after completion of the lab and give them to your instructor for review
+
+**Multiple choice**
+
+1.  What should you do if a chemical gets in your eyes?\
+    A. Ignore it\
+    B. Flush with water immediately\
+    C. Leave lab\
+    D. Tell a classmate
+
+2.  Where should broken glass be disposed of?\
+    A. Trash\
+    B. Sink\
+    C. Designated container\
+    D. Floor
+
+3.  Why should you not eat in the lab?\
+    A. Messy\
+    B. Contamination risk\
+    C. Rules only\
+    D. No reason
+
+> **Short answer**
+
+4.  Describe one hazard you observed or learned about.
+
+5.  How does PPE reduce risk in the lab?
+
+6.  Which measuring device was most precise for measuring liquid volume, and why?
+
+7.  Which device was the least precise for measuring 10 mL of liquid?
+
+8.  Was the most precise instrument also the most accurate? Explain your answer using your data.
+
+9.  Why is it important to read the bottom of the meniscus when measuring liquid volume?
+
+10. How does the base‑10 structure of the metric system reduce calculation errors?
+
+11. What source of error could affect mass or volume measurements in this lab?
+
+12. Explain why SI units are essential for communicating scientific data.
+
+13. Convert 250 mL to liters.
+
+14. A cell is 5 µm wide. How many meters is this?
+
+15. Explain one advantage of using Celsius in biology experiments.
+
+16. Which metric prefix would be most appropriate for measuring bacterial size, and why?
+
+17. Describe a potential laboratory error that could occur if imperial units were used instead of SI units.
+
+18. Describe one hazard you observed or learned about.
+
+19. How does PPE reduce risk in the lab?
+
+**Additional Student Resources**
+
+**Metric Conversions and Scientific measures.** From New York City College of Technology, CC BY NC SA.
+
+<https://openlab.citytech.cuny.edu/bio-oer/biology-basics/units-of-measure/>.
+
+**Quantitative Skills.**
+
+This site has instructions on variables, graphing a line, slope activity, and creating a line of best fit. From New York City College of Technology, CC BY NC SA.
+
+<https://openlab.citytech.cuny.edu/bio-oer/biology-basics/quantitative-skills/>.
+
+**Reporting Science**
+
+This is a description of how to write lab reports. From New York City College of Technology, CC BY NC SA.
+
+<https://openlab.citytech.cuny.edu/bio-oer/biology-basics/reporting-on-science/>.
+
+## **Appendix: Laboratory Safety and Measurement Terms**
+
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| **Term**                            | **Definition**                                                                                           |
++:====================================+:=========================================================================================================+
+| Accuracy                            | How close a measured value is to the true or accepted value.                                             |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Balance                             | An instrument used to measure mass.                                                                      |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Base Units                          | Standard units in the metric system such as meter, gram, liter, and second.                              |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Biological Hazard                   | Living organisms or biological materials that may cause harm.                                            |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Chemical Hazard                     | A harmful substance that can cause injury or damage.                                                     |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Contamination                       | The introduction of unwanted substances can affect results.                                              |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Conversion                          | The process of changing a measurement from one unit to another.                                          |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Data Recording                      | The accurate documentation of observations and measurements is important.                                |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Density                             | The mass of a substance per unit of volume is incorrect.                                                 |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Dependent Variable                  | The variable that is measured or observed in an experiment.                                              |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Experimental Error                  | Deviation from the expected result due to limitations or mistakes.                                       |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Eyewash Station                     | A safety device used to flush the eyes in case of chemical exposure.                                     |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Graduated Cylinder                  | A piece of laboratory glassware used to accurately measure liquid volume.                                |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Graphing                            | The visual representation of data for analysis is important.                                             |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Hazard                              | A potential source of harm such as chemicals, heat, or sharp objects.                                    |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Independent Variable                | The variable that is changed or controlled in an experiment is correct.                                  |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Laboratory Procedure                | Step-by-step instructions followed during an experiment.                                                 |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Laboratory Safety                   | Practices are used to prevent accidents and ensure safe working conditions in a lab.                     |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Length                              | The measurement of distance from one point to another is important.                                      |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Mass                                | The amount of matter in an object.                                                                       |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Meniscus                            | The curved surface of a liquid in a container used for accurate measurement.                             |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Metric Prefix                       | A factor that indicates multiples or fractions of base units (e.g., kilo-, milli-, micro-).              |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Metric System (SI)                  | A decimal-based system of measurement used in science worldwide.                                         |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Percent Error                       | A calculation that describes how far a measured value is from the true value, expressed as a percentage. |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Personal Protective Equipment (PPE) | Protective clothing and gear like goggles and gloves used to prevent injury.                             |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Physical Hazard                     | Environmental factors such as heat, glass, or equipment that can cause injury.                           |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Pipette                             | A tool used to measure and transfer small volumes of liquid accurately.                                  |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Precision                           | The consistency or repeatability of measurements is important.                                           |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Reproducibility                     | The ability to obtain consistent results across repeated trials is important.                            |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Scatter Plot                        | A graph used to display relationships between two variables.                                             |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Scientific Measurement              | The process of obtaining quantitative data using standardized methods.                                   |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Tare                                | The process of resetting a balance to zero before measuring.8                                            |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Temperature                         | A measure of the amount of heat energy in a substance.                                                   |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Volume                              | The amount of space an object or substance occupies.                                                     |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Waste Disposal                      | The proper handling and discarding of laboratory materials.                                              |
++-------------------------------------+----------------------------------------------------------------------------------------------------------+

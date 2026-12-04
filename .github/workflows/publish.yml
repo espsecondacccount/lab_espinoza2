@@ -1,0 +1,49 @@
+on:
+  workflow_dispatch:
+  push:
+    branches: main
+
+name: Quarto Publish
+
+# Deploys straight to GitHub Pages (Settings > Pages > Source: GitHub Actions),
+# so built files are never committed and the repo history stays small.
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: Point GitHub links at this repository
+        run: |
+          printf 'book:\n  repo-url: %s/%s\n  repo-branch: %s\n' \
+            "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_REF_NAME" > _quarto-github.yml
+
+      - name: Render
+        uses: quarto-dev/quarto-actions/render@v2
+        env:
+          QUARTO_PROFILE: github
+
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _book
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

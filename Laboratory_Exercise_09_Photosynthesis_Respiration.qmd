@@ -1,0 +1,590 @@
+# **Photosynthesis and Respiration**
+
+> Plants play a critical role in the flow of energy through ecosystems by capturing sunlight and converting it into chemical energy through the process of photosynthesis. In this process, plants use light energy, along with carbon dioxide (CO₂) from the atmosphere and water (H₂O) from the soil, to synthesize glucose (C₆H₁₂O₆), a type of sugar that stores energy in its chemical bonds. Oxygen (O₂) is released as a byproduct. This process is summarized by the following equation:
+>
+> ***6H~2~O + 6CO~2~* + light + energy→*C~6~H~12~O~6~ + 6O~2~ + 6H2O + 6CO~2~***
+>
+> The glucose produced during photosynthesis serves as an energy-rich molecule that plants can use later to fuel cellular activities. When energy is needed, plants (like all living organisms) break down glucose through the process of cellular respiration. During cellular respiration, glucose reacts with oxygen to produce carbon dioxide, water, and usable energy in the form of ATP (adenosine triphosphate). This process releases the stored energy from glucose and is described by the following equation:
+>
+> ***C~6~H~12~O~6~+6O~2~* → 6*H2O + 6CO* + energy (ATP)**
+>
+> Cellular respiration occurs in the mitochondria of cells and is essential for powering cellular processes such as growth, movement, and biosynthesis. Photosynthesis stores energy; cellular respiration releases it, making these processes complementary and interdependent.
+>
+> All organisms, including both plants and animals, rely on cellular respiration to obtain energy. The ATP produced is used to drive many biological reactions by converting ADP (adenosine diphosphate) and inorganic phosphate into ATP. Together, photosynthesis and cellular respiration form a cycle that connects the flow of energy and the cycling of carbon and oxygen in living systems.
+
+## **Objectives**
+
+> By the end of this lab, students will be able to:
+
+1.  Describe the processes of **photosynthesis and cellular respiration**, including their balanced equations.
+
+2.  Explain the relationship between photosynthesis and respiration in the cycling of energy and matter.
+
+3.  Measure changes in **oxygen (O₂)** and **carbon dioxide (CO₂)** using gas sensors.
+
+4.  Compare plant metabolic activity under **light and dark conditions**.
+
+5.  Calculate and interpret the **rates of photosynthesis and respiration** using graphical data.
+
+6.  Distinguish between **gas production and consumption** based on experimental observations.
+
+7.  Relate experimental results to key biological concepts such as **energy transfer and ATP production**.
+
+> ![](images/lab09/fig-01.jpg){width="3.0in" height="1.9104472878390202in"}
+
+**Figure 1:** A diagram showing a respiration chamber containing plant leaves connected to carbon dioxide (CO₂) and oxygen (O₂) sensors, which are linked to a computer interface. The chamber is positioned within a circular fluorescent light ring for the light trial, allowing illumination from all sides, while the sensors measure gas changes during photosynthesis and respiration.
+
+## **Pre-Lab Exercise**
+
+**Terms to Define**
+
+- Photosynthesis
+
+- Cellular respiration
+
+- Chloroplast
+
+- Mitochondrion
+
+- Glucose
+
+- ATP
+
+- Light reactions
+
+- Calvin cycle
+
+- Oxidation
+
+- Reduction
+
+- Gas exchange
+
+- Carbon dioxide (CO₂)
+
+- Oxygen (O₂)
+
+- Metabolic rate
+
+- Enzyme
+
+- Autotroph
+
+- Stomata
+
+- Aerobic respiration
+
+- Anaerobic respiration
+
+- Equilibrium
+
+**Multiple Choice (20 Questions)**
+
+1.  Photosynthesis occurs in the:\
+    A. Nucleus\
+    B. Mitochondria\
+    C. Chloroplast\
+    D. Ribosome
+
+2.  Cellular respiration occurs in the:\
+    A. Chloroplast\
+    B. Mitochondria\
+    C. Membrane\
+    D. Nucleus
+
+3.  Photosynthesis requires:\
+    A. Oxygen\
+    B. Carbon dioxide and light\
+    C. ATP only\
+    D. Nitrogen
+
+4.  The product of photosynthesis is:\
+    A. CO₂\
+    B. Glucose\
+    C. ATP only\
+    D. Nitrogen
+
+5.  Cellular respiration produces:\
+    A. Oxygen\
+    B. Glucose\
+    C. ATP\
+    D. Light
+
+6.  Oxygen is:\
+    A. Consumed in respiration\
+    B. Produced in respiration\
+    C. Not involved\
+    D. Only in plants
+
+7.  CO₂ in photosynthesis is:\
+    A. Produced\
+    B. Consumed\
+    C. Not used\
+    D. Neutral
+
+8.  Glucose is:\
+    A. Waste\
+    B. Energy source\
+    C. Gas\
+    D. Enzyme
+
+9.  ATP is:\
+    A. Structural molecule\
+    B. Energy carrier\
+    C. Waste\
+    D. Gas
+
+10. Light reactions occur in:\
+    A. Cytoplasm\
+    B. Thylakoid membrane\
+    C. Nucleus\
+    D. Ribosome
+
+11. Calvin cycle occurs in:\
+    A. Thylakoid\
+    B. Stroma\
+    C. Membrane\
+    D. Cytoplasm
+
+12. In darkness, plants:\
+    A. Only photosynthesize\
+    B. Only respire\
+    C. Do both equally\
+    D. Stop metabolism
+
+13. A positive CO₂ slope means:\
+    A. CO₂ consumption\
+    B. CO₂ production\
+    C. No change\
+    D. Error
+
+14. A negative O₂ slope means:\
+    A. Oxygen production\
+    B. Oxygen consumption\
+    C. No change\
+    D. Evaporation
+
+15. Plants in light:\
+    A. Only respire\
+    B. Both processes occur\
+    C. Stop metabolism\
+    D. Use only CO₂
+
+16. Photosynthesis stores energy as:\
+    A. Heat\
+    B. Glucose\
+    C. Light\
+    D. ATP only
+
+17. Respiration releases energy as:\
+    A. Light\
+    B. ATP\
+    C. Heat only\
+    D. Sugar
+
+18. CO₂ sensor measures:\
+    A. Temperature\
+    B. Gas concentration\
+    C. Light\
+    D. Pressure
+
+19. Gas exchange occurs through:\
+    A. Roots\
+    B. Stomata\
+    C. Leaves only\
+    D. Stem
+
+20. A higher slope means:\
+    A. Slower rate\
+    B. Faster rate\
+    C. No change\
+    D. Error
+
+**Short Answer (10 Questions)**
+
+1.  Write the equation for photosynthesis.
+
+2.  Write the equation for cellular respiration.
+
+3.  How are photosynthesis and respiration related?
+
+4.  What is the role of chloroplasts?
+
+5.  What is ATP and why is it important?
+
+6.  Why do plants perform respiration?
+
+7.  What happens in light reactions?
+
+8.  What happens in the Calvin cycle?
+
+9.  Why measure CO₂ and O₂?
+
+10. What do you expect in dark conditions?
+
+## **Materials**
+
+- Computer and computer interface
+
+- aluminum foil
+
+- ring stand and utility clamp
+
+- O~2~ Gas Sensor
+
+- CO~2~ Gas Sensor
+
+- biochamber
+
+- 12-inch ring fluorescent lamp
+
+- spinach leaves
+
+> **Starting Point for Laboratory Procedure**
+>
+> If the equipment at your workstation has already been properly set up, you may begin the laboratory procedure at this point.
+>
+> If the equipment has not been set up, you must first consult the addendum section provided at the conclusion of this laboratory document. Carefully follow the setup instructions outlined there. Upon completing the equipment setup, return to this point to begin the laboratory procedure.
+
+### **Sensor Calibration**
+
+1.  **CO2** Sensor
+
+    a.  Wait 90 seconds, then place the tip of a **stylus** into the CAL slot of the CO2 Sensor (between the red bands)
+
+    b.  Hold until the red-light blinks three times, then release. Note: If the light becomes steady, wait until it goes out, and then try again. The reading should be between **.300-.500 ppt**.
+
+### **O~2~ Sensor**
+
+a.  Select the Experiment Tab
+
+b.  Select Calibrate from the drop-down menu
+
+<!-- -->
+
+3.  Check the box for LabPro: 1 CH 2: Oxygen Gas \'
+
+> 1v. Click on the \"**Calibrate Now Box**\" in the Sensor Settings window box
+
+a.  Enter **20.9** as Reading 1
+
+b.  Click \"**Keep**\"
+
+c.  Place the tip of a stylus into the CAL slot of the O2 Sensor (between the green bands)
+
+    i.  Hold until the voltage reading in the right middle of the Sensor Settings box is close to O **(0.01-0.09 V)**
+
+    ii. While holding the button in to maintain the near zero voltage reading. enter O for Reading 2.
+
+        1.  Click \"Keep\"
+
+        2.  Click \"Done\"
+
+**TEST PROCEDURE:** Note for best results conduct the foil-wrapped test first
+
+## **Foil-Wrapped Chamber (Dark Chamber) Test**
+
+1.  Assemble the lamp. Important: Do not turn the lamp on until instructed to do so.
+
+2.  Wrap the BioChamber with aluminum foil so that no light will reach the leaves.
+
+    a.  Wrap the outside of the chamber with foil.
+
+    b.  Cover the lid with foil, poking the holes open to insert the sensors.
+
+3.  Cover the bottom of the chamber with one layer of fresh turgid spinach leaves. Remove any stems that could interfere with an even lining of the bottom.
+
+4.  Secure the lid on the chamber and insert the sensors into the holes.
+
+5.  Wait five minutes for the sensors to equilibrate, then click ![](images/lab09/fig-02.png){width="0.9348840769903762in" height="0.32016622922134735in"} to begin the 15-minute data collection.
+
+6.  When data collection is complete, find the rate of respiration.
+
+    a.  Click anywhere on the CO2 graph. Autoscale the data by clicking the **Autoscale** button on the toolbar.
+
+    b.  Move the cursor to the point where the data values begin to increase. Hold down the left mouse button and drag the cursor to select the region of increasing CO2 gas concentration.
+
+    c.  Click on the Linear Fit button to perform a linear regression. A box will appear with the formula for a best fit line.
+
+    d.  Record the slope of the line, m, as the rate of respiration in Table 1.
+
+    e.  Close the linear regression box.
+
+    f.  Repeat Steps 5 a--e for the O2 graph, selecting the region of decreasing O2 concentration.
+
+7.  Store your data by choosing Store Latest Run from the Experiment menu.
+
+8.  When data collection has finished, change the column heading of the latest run by clicking on the column heading and typing \"**Dark Run\"** in the pop-up box
+
+> **\
+> Plain chamber (light chamber) test**
+
+9.  Remove the aluminum foil from the respiration chamber and invert the chamber to remove the leaves and accumulated gases.
+
+10. Line the bottom of the chamber with fresh turgid spinach leaves.
+
+11. Secure the lid on the chamber and insert the sensors into the holes.
+
+12. Place the chamber inside the bulb and turn on the lamp.
+
+13. Repeat Steps 4 --6 to collect and analyze data.
+
+14. When data collection has finished, change the column heading of the latest run by clicking on the column heading and typing \"Light Run\" in the pop-up box
+
+### **Determine the Rates of Photosynthesis/Respiration**
+
+1.  Click near the start of the CO2 graph. Move the mouse pointer to the point where the data values begin to increase or decrease. Hold down the left mouse button. Drag the pointer to the point where the data ceases to increase/ decrease and release the mouse button
+
+2.  Click on the Linear Fit button, ![](images/lab09/fig-03.png){.no-invert width="0.2563637357830271in" height="0.2563637357830271in"} , (**Analyze → Linear Fit**) to perform a linear regression. Select both probes.
+
+3.  A floating box will appear near each data line with the formulas for best fit
+
+4.  Record the slope of the lines, m, from each box in Table 1 as the rate of photosynthesis/ respiration for each condition (move boxes if necessary)
+
+5.  Click near the start of the 02 graph. Move the mouse pointer to the point where the data values begin to increase or decrease. Hold down the left mouse button. Drag the pointer to the point where the data ceases to increase/ decrease and release the mouse button
+
+### **Determine the Rates of Photosynthesis/Respiration**
+
+> Click near the start of the CO2 graph. Move the mouse pointer to the point where the data values begin to increase or decrease. Hold down the left mouse button. Drag the pointer to the point where the data ceases to increase/ decrease and release the mouse button
+
+1.  Click on the **Linear Fit** ![](images/lab09/fig-04.png){.no-invert width="0.2548611111111111in" height="0.23169181977252842in"} button to perform a linear regression. Select both probes.
+
+2.  A floating box will appear near each data line with the formulas for best fit
+
+3.  Record the slope of the lines, ***m***, from each box in Table 1 as the rate of photosynthesis/respiration for each condition (move boxes if necessary)
+
+4.  Click near the start of the 0~2~ graph. Move the mouse pointer to the point where the data values begin to increase or decrease. Hold down the left mouse button. Drag the pointer to the point where the data ceases to increase/decrease and release the mouse button
+
+5.  Clean and dry the chamber.
+
+## **Data**
+
+> **Table 9.1 Experimental Data showing Carbon Dioxide (CO₂) and Oxygen (O₂) Rates for Plant Leaves Under Two Conditions: Dark and Light**
+
++-----------------------+------------------------------------------------------+-----------------------------------------------------+
+| > Table 1             |                                                      |                                                     |
++:======================+======================================================+=====================================================+
+| > **Leaves**          | > **CO~2~ rate of production/consumption (ppt/min)** | > **O~2~ rate of production/consumption (ppt/min)** |
++-----------------------+------------------------------------------------------+-----------------------------------------------------+
+| > In the dark         |                                                      |                                                     |
++-----------------------+------------------------------------------------------+-----------------------------------------------------+
+| > In the light        |                                                      |                                                     |
++-----------------------+------------------------------------------------------+-----------------------------------------------------+
+
+> Describe the trends in the production or consumption of CO2 and O2 in the following conditions:
+
+- Without light
+
+- With Light.
+
+## **Post-Lab Questions**
+
+**Multiple Choice (15 Questions)**
+
+1.  In darkness, CO₂ levels:\
+    A. Decrease\
+    B. Increase\
+    C. Stay same\
+    D. Disappear
+
+2.  In light, O₂ levels:\
+    A. Decrease\
+    B. Increase\
+    C. Stay same\
+    D. Disappear
+
+3.  Photosynthesis rate is determined by:\
+    A. Volume\
+    B. Slope\
+    C. Time only\
+    D. Color
+
+4.  Positive slope indicates:\
+    A. Decrease\
+    B. Increase\
+    C. No change\
+    D. Error
+
+5.  Negative slope indicates:\
+    A. Increase\
+    B. Decrease\
+    C. Stable\
+    D. Error
+
+6.  Plants in light produce:\
+    A. CO₂ only\
+    B. O₂\
+    C. Nitrogen\
+    D. Methane
+
+7.  Respiration always:\
+    A. Produces CO₂\
+    B. Produces O₂\
+    C. Stops in light\
+    D. Uses nitrogen
+
+8.  Data variation may result from:\
+    A. Leaf size\
+    B. Light\
+    C. Temperature\
+    D. All the above
+
+9.  Faster respiration shows:\
+    A. Steeper slope\
+    B. Flat line\
+    C. No gas exchange\
+    D. Negative data
+
+10. Photosynthesis depends on:\
+    A. Light\
+    B. CO₂\
+    C. Water\
+    D. All the above
+
+11. Gas sensors measure:\
+    A. Mass\
+    B. Concentration\
+    C. Volume\
+    D. Energy
+
+12. Dark results show:\
+    A. Photosynthesis\
+    B. Respiration\
+    C. Both equally\
+    D. Neither
+
+13. Light results show:\
+    A. Photosynthesis dominance\
+    B. Respiration only\
+    C. No reaction\
+    D. Freezing
+
+14. Slower rate shows:\
+    A. Steep slope\
+    B. Flat slope\
+    C. Vertical line\
+    D. Curved line
+
+15. ATP is produced during:\
+    A. Photosynthesis only\
+    B. Respiration\
+    C. Both\
+    D. Neither
+
+**Short Answer (10 Questions).**
+
+All questions must be completed prior to leaving the laboratory. Upon completion, you must present your responses to the instructor for review and verification.
+
+1.  What happened to CO₂ in dark vs light?
+
+2.  What happened to O₂ in dark vs light?
+
+3.  How do your graphs support respiration?
+
+4.  How do your graphs support photosynthesis?
+
+5.  Explain positive vs negative slopes.
+
+6.  Why is light essential for photosynthesis?
+
+7.  What factors affected your results?
+
+8.  How would more leaves affect results?
+
+9.  What errors could occur in this lab?
+
+10. How do these processes support life?
+
+## **Potential Poster Topics**
+
+1.  Design and perform an experiment to test one of the factors that might influence the rate of oxygen production or consumption in Question 5.
+
+2.  Compare the rates of photosynthesis and respiration among several types of plants.
+
+## **Addendum: Setup Instructions**
+
+1.  Open and turn on the computer
+
+2.  Attach one end of the AC adapter cord to the rear side of the Interface and plug the other end of the cord into the outlet
+
+3.  Connect one end of the serial cable to the interface and the other end to a USB port on the laptop computer
+
+4.  Open the LoggerPro program by double clicking on the desktop icon
+
+5.  Set up the Sensors
+
+### **CO2**
+
+1.  Ensure the switch is set to the Low (0-10,000 ppm) setting
+
+> **2.** Connect the CO2 Gas Sensor to Channel 1 (CH 1) on the left side of the Vernier computer interface. You should see a box with a reading in the lower left corner of the screen
+
+b.  **O2** Connect the O2 Gas Sensor to Channel 2 (CH 2) on the left side of the Vernier computer interface
+
+<!-- -->
+
+6.  Prepare the computer for data collection:
+
+    a.  Select the File tab
+
+    b.  Select Open from the drop-down menu
+
+    c.  Select ***Biology with Vernier***
+
+    d.  Select Experiment **\"31C Photo (CO2 and O2)\"** from the end of the list
+
+    e.  Two graphs will appear. Move your cursor to the background of the CO2 graph and double click. The graph options box will appear. Under the axis options tab, for the \"Y\" axis, change the \"Scaling:\" setting from \"manual\" to \"Autoscale\" Click "**Done**"
+
+    f.  Repeat \"Y\" axis scaling change for the O2 graph
+
+## **Appendix: Photosynthesis and Respiration Terms**
+
+  -------------------------------------------------------------------------------------------------------------
+  **Term**                **Definition**
+  ----------------------- -------------------------------------------------------------------------------------
+  Aerobic Respiration     The process of producing ATP using oxygen in the mitochondria.
+
+  Anaerobic Respiration   Energy production without oxygen, resulting in less ATP.
+
+  ATP                     Adenosine triphosphate, the main energy-carrying molecule used by cells.
+
+  Autotroph               An organism that produces its own food using light or chemical energy.
+
+  Calvin Cycle            The stage of photosynthesis where carbon dioxide is used to produce glucose.
+
+  Carbon Dioxide (CO2)    A gas used in photosynthesis and released during respiration.
+
+  Cellular Respiration    The process that converts glucose into ATP, carbon dioxide, and water.
+
+  Chloroplast             The organelle in plant cells where photosynthesis occurs.
+
+  Enzyme                  A protein that speeds up chemical reactions.
+
+  Equilibrium             A state where there is no net change in concentration or energy.
+
+  Gas Exchange            The movement of oxygen and carbon dioxide into and out of cells.
+
+  Glucose                 A sugar molecule that stores energy produced during photosynthesis.
+
+  Light Reactions         The stage of photosynthesis that captures light energy and produces ATP and oxygen.
+
+  Metabolic Rate          The rate at which chemical reactions occur in an organism.
+
+  Mitochondrion           The organelle where cellular respiration occurs.
+
+  Oxidation               The loss of electrons during a chemical reaction.
+
+  Oxygen (O2)             A gas used in respiration and produced during photosynthesis.
+
+  Photosynthesis          The process plants use to convert light energy into chemical energy in glucose.
+
+  Reduction               The gain of electrons during a chemical reaction.
+
+  Stomata                 Small openings in leaves that allow gas exchange.
+
+  Stroma                  The fluid-filled space in chloroplasts where the Calvin cycle occurs.
+
+  Thylakoid               Membrane structures in chloroplasts where light reactions occur.
+  -------------------------------------------------------------------------------------------------------------
+
+**This laboratory exercise is adapted from *Biology with Vernier: Experiment 31C -- Photosynthesis and Respiration* (November 1, 2022), with later modifications for instructional use.**
