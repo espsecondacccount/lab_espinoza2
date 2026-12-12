@@ -270,23 +270,25 @@ You should see both probes listed on the screen. If not, check connections or tr
 
 **Table 1: Water (No Buffer)**
 
-  -----------------------------------------------------------------------------
-   **Total Drops Added**  **pH (Acid - Beaker A)**   **pH (Base - Beaker B)**
-  ----------------------- -------------------------- --------------------------
-           **0**                                     
+![](images/paste-26.png)
 
-           **5**                                     
-
-          **10**                                     
-
-          **15**                                     
-
-          **20**                                     
-
-          **25**                                     
-
-          **30**                                     
-  -----------------------------------------------------------------------------
++-----------------------+--------------------------+--------------------------+
+| **Total Drops Added** | **pH (Acid - Beaker A)** | **pH (Base - Beaker B)** |
++:=====================:+:=========================+:=========================+
+| **0**                 |                          |                          |
++-----------------------+--------------------------+--------------------------+
+| **5**                 |                          |                          |
++-----------------------+--------------------------+--------------------------+
+| **10**                |                          |                          |
++-----------------------+--------------------------+--------------------------+
+| **15**                |                          |                          |
++-----------------------+--------------------------+--------------------------+
+| **20**                |                          |                          |
++-----------------------+--------------------------+--------------------------+
+| **25**                |                          |                          |
++-----------------------+--------------------------+--------------------------+
+| **30**                |                          |                          |
++-----------------------+--------------------------+--------------------------+
 
 **Graph:**
 
@@ -312,23 +314,25 @@ You should see both probes listed on the screen. If not, check connections or tr
 
 **Table 2: Buffered Solution (Bufferin)**
 
-  -----------------------------------------------------------------------------
-   **Total Drops Added**  **pH (Acid - Beaker A)**   **pH (Base - Beaker B)**
-  ----------------------- -------------------------- --------------------------
-           **0**                                     
+![](images/paste-27.png)
 
-           **5**                                     
-
-          **10**                                     
-
-          **15**                                     
-
-          **20**                                     
-
-          **25**                                     
-
-          **30**                                     
-  -----------------------------------------------------------------------------
++-----------------------+--------------------------+--------------------------+
+| **Total Drops Added** | **pH (Acid - Beaker A)** | **pH (Base - Beaker B)** |
++:=====================:+:=========================+:=========================+
+| **0**                 |                          |                          |
++-----------------------+--------------------------+--------------------------+
+| **5**                 |                          |                          |
++-----------------------+--------------------------+--------------------------+
+| **10**                |                          |                          |
++-----------------------+--------------------------+--------------------------+
+| **15**                |                          |                          |
++-----------------------+--------------------------+--------------------------+
+| **20**                |                          |                          |
++-----------------------+--------------------------+--------------------------+
+| **25**                |                          |                          |
++-----------------------+--------------------------+--------------------------+
+| **30**                |                          |                          |
++-----------------------+--------------------------+--------------------------+
 
 **Graph:**
 
@@ -361,17 +365,17 @@ In this exercise, you will observe how water can move from one container to anot
 **Table 3 (Paper Towel Water Movement Observations):**\
 A table for recording observations during an experiment where a paper towel connects two beakers, one with water and one empty. Students note changes over time, such as water movement and levels in each beaker, at regular intervals.
 
-+--------------------+-----------------------------------------------------+
-| > **Elapsed Time** | **Observations**                                    |
-| >                  |                                                     |
-| > **(in minutes)** |                                                     |
-+:==================:+=====================================================+
-| 0                  |                                                     |
-+--------------------+-----------------------------------------------------+
-| 60                 |                                                     |
-+--------------------+-----------------------------------------------------+
-| 120                |                                                     |
-+--------------------+-----------------------------------------------------+
++--------------------+--------------------------------------------------+
+| > **Elapsed Time** | **Observations**                                 |
+| >                  |                                                  |
+| > **(in minutes)** |                                                  |
++:==================:+==================================================+
+| 0                  |                                                  |
++--------------------+--------------------------------------------------+
+| 60                 |                                                  |
++--------------------+--------------------------------------------------+
+| 120                |                                                  |
++--------------------+--------------------------------------------------+
 
 ## **Activity 3: Demonstration of Surface Tension (Adhesion and Cohesion)**
 
@@ -407,40 +411,40 @@ You will use a molecular model kit to build three-dimensional representations of
 > **Table 5 (Element Spheres and Bonding):**\
 > A table for identifying common elements shown as spheres in molecular models, with columns to list each element and the number of bonds it typically forms.
 
-+--------------------+---------------------+----------------------------+
-| > **Sphere color** | > **Element**       | > **\# of bonds it forms** |
-+:==================:+=====================+============================+
-| > black            |                     |                            |
-+--------------------+---------------------+----------------------------+
-| > white            |                     |                            |
-+--------------------+---------------------+----------------------------+
-| > red              |                     |                            |
-+--------------------+---------------------+----------------------------+
-| > blue             |                     |                            |
-+--------------------+---------------------+----------------------------+
++--------------------+--------------------+----------------------------+
+| > **Sphere color** | > **Element**      | > **\# of bonds it forms** |
++:==================:+====================+============================+
+| > black            |                    |                            |
++--------------------+--------------------+----------------------------+
+| > white            |                    |                            |
++--------------------+--------------------+----------------------------+
+| > red              |                    |                            |
++--------------------+--------------------+----------------------------+
+| > blue             |                    |                            |
++--------------------+--------------------+----------------------------+
 
 2.  Build a molecular model for each molecule listed in the table below. Use the molecular formula to collect the correct spheres first, then put them together so that every hole is filled with a bond. Have your instructor verify your models Write the structural formula from the model you built in the table below. *Hint: some of these molecules may include double or triple bonds*
 
 > ***Table 6 (Molecular Model Building Activity):**\
 > A table for recording molecular model results, where students build each molecule using spheres and bonds, then write the corresponding structural formula based on the completed model.*
 
-+----------------------------------------------------------------------------------------+-------------------------+----------------------------------+
-| > **Molecule**                                                                         | > **Molecular Formula** | > **Structural Formula**         |
-+========================================================================================+=========================+==================================+
-| > Methane                                                                              | > CH₄                   |                                  |
-+----------------------------------------------------------------------------------------+-------------------------+----------------------------------+
-| > Ethane                                                                               | > C₂H₆                  |                                  |
-+----------------------------------------------------------------------------------------+-------------------------+----------------------------------+
-| > Ethene                                                                               | > C₂H₄                  |                                  |
-+----------------------------------------------------------------------------------------+-------------------------+----------------------------------+
-| > Methanol                                                                             | > CH₄O                  |                                  |
-+----------------------------------------------------------------------------------------+-------------------------+----------------------------------+
-| > Formaldehyde                                                                         | > CH₂O                  |                                  |
-+----------------------------------------------------------------------------------------+-------------------------+----------------------------------+
-| > Acetone (*contains a carbonyl group at a ketone position between two methyl groups*) | > C₃H₆O                 |                                  |
-+----------------------------------------------------------------------------------------+-------------------------+----------------------------------+
-| > Glycine (a *2-carbon compound; contains an amino and a carboxyl group on each end*)  | > C₂H₅NO₂               |                                  |
-+----------------------------------------------------------------------------------------+-------------------------+----------------------------------+
++----------------------------------------------------------------------------------------+-------------------------+--------------------------+
+| > **Molecule**                                                                         | > **Molecular Formula** | > **Structural Formula** |
++========================================================================================+=========================+==========================+
+| > Methane                                                                              | > CH₄                   |                          |
++----------------------------------------------------------------------------------------+-------------------------+--------------------------+
+| > Ethane                                                                               | > C₂H₆                  |                          |
++----------------------------------------------------------------------------------------+-------------------------+--------------------------+
+| > Ethene                                                                               | > C₂H₄                  |                          |
++----------------------------------------------------------------------------------------+-------------------------+--------------------------+
+| > Methanol                                                                             | > CH₄O                  |                          |
++----------------------------------------------------------------------------------------+-------------------------+--------------------------+
+| > Formaldehyde                                                                         | > CH₂O                  |                          |
++----------------------------------------------------------------------------------------+-------------------------+--------------------------+
+| > Acetone (*contains a carbonyl group at a ketone position between two methyl groups*) | > C₃H₆O                 |                          |
++----------------------------------------------------------------------------------------+-------------------------+--------------------------+
+| > Glycine (a *2-carbon compound; contains an amino and a carboxyl group on each end*)  | > C₂H₅NO₂               |                          |
++----------------------------------------------------------------------------------------+-------------------------+--------------------------+
 
 > Several functional groups are commonly found in organic molecules. Using the table below, build a molecular model for each listed functional group. Then, record the corresponding structural formula for each model you construct. Refer to pages 47--49 of your textbook for guidance on the shapes and characteristic properties of these functional groups.
 >
@@ -448,19 +452,19 @@ You will use a molecular model kit to build three-dimensional representations of
 > Table 7 (Functional Groups Molecular Models):**\
 > A table for recording common functional groups in organic molecules, where students build each group using molecular models and then write the corresponding structural formula, with dashes indicating bonds attached to a carbon atom.
 
-+------------------------+--------------------------+------------------------+
-| > **Functional Group** | > **Structural Formula** | > **Characteristics**  |
-+========================+==========================+========================+
-| > Amino (-NH2)         |                          |                        |
-+------------------------+--------------------------+------------------------+
-| > Carbonyl (-CO-)      |                          |                        |
-+------------------------+--------------------------+------------------------+
-| > Carboxyl (-COOH)     |                          |                        |
-+------------------------+--------------------------+------------------------+
-| > Hydroxyl (-OH)       |                          |                        |
-+------------------------+--------------------------+------------------------+
-| > Methyl (-CH4)        |                          |                        |
-+------------------------+--------------------------+------------------------+
++------------------------+--------------------------+-----------------------+
+| > **Functional Group** | > **Structural Formula** | > **Characteristics** |
++========================+==========================+=======================+
+| > Amino (-NH2)         |                          |                       |
++------------------------+--------------------------+-----------------------+
+| > Carbonyl (-CO-)      |                          |                       |
++------------------------+--------------------------+-----------------------+
+| > Carboxyl (-COOH)     |                          |                       |
++------------------------+--------------------------+-----------------------+
+| > Hydroxyl (-OH)       |                          |                       |
++------------------------+--------------------------+-----------------------+
+| > Methyl (-CH4)        |                          |                       |
++------------------------+--------------------------+-----------------------+
 
 3.  Determine the molecular formula of each molecule using the abbreviated structural formula below. Ethanol is given as an example. You do not need to build these molecules. *(remember to follow the rules of writing molecular formulas from the introduction)*
 
@@ -468,27 +472,30 @@ You will use a molecular model kit to build three-dimensional representations of
 > Table 8 (Determining Molecular Formulas):**\
 > A table where students determine and record the molecular formulas of molecules based on given abbreviated structural formulas, with ethanol provided as an example.
 
-| Abbreviated structural formula | Molecular formula | Abbreviated structural formula | Molecular formula |
-|---|---|---|---|
-| CH₃-CH₂-OH | C₂H₆O | ![A structure of a chemical formula.](images/lab03/fig-02.jpg){width="1.03in"} |  |
-| ![A chemical formula of a molecule.](images/lab03/fig-03.jpg){width="0.83in"} |  | ![A diagram of a molecule.](images/lab03/fig-04.jpg){width="1.55in"} |  |
-| ![A chemical structure with black letters.](images/lab03/fig-05.jpg){width="1.22in"} |  | ![A structure of a chemical formula.](images/lab03/fig-06.jpg){width="0.98in"} |  |
-
++--------------------------------------------------------------------------------------+-------------------+--------------------------------------------------------------------------------+-------------------+
+| Abbreviated structural formula                                                       | Molecular formula | Abbreviated structural formula                                                 | Molecular formula |
++======================================================================================+===================+================================================================================+===================+
+| CH₃-CH₂-OH                                                                           | C₂H₆O             | ![A structure of a chemical formula.](images/lab03/fig-02.jpg){width="1.03in"} |                   |
++--------------------------------------------------------------------------------------+-------------------+--------------------------------------------------------------------------------+-------------------+
+| ![A chemical formula of a molecule.](images/lab03/fig-03.jpg){width="0.83in"}        |                   | ![A diagram of a molecule.](images/lab03/fig-04.jpg){width="1.55in"}           |                   |
++--------------------------------------------------------------------------------------+-------------------+--------------------------------------------------------------------------------+-------------------+
+| ![A chemical structure with black letters.](images/lab03/fig-05.jpg){width="1.22in"} |                   | ![A structure of a chemical formula.](images/lab03/fig-06.jpg){width="0.98in"} |                   |
++--------------------------------------------------------------------------------------+-------------------+--------------------------------------------------------------------------------+-------------------+
 
 4.  Create two different models which both have the molecular formula C₂H₆O. Draw the structural formula of each in the table below.
 
 > **Table 9 (Isomers of C₂H₆O):**\
 > A table where students draw and compare two different structural formulas for molecules with the same molecular formula (C₂H₆O), illustrating that the same formula can produce different structures (isomers).
 
-+-------------------------------------------------------------------------------------------+-------------------------+---------------------------------+
-| > **Molecule**                                                                            | > **Molecular Formula** | > **Structural formula**        |
-+===========================================================================================+=========================+=================================+
-| > Ethanol *(Start by making a hydroxyl group.*                                            |                         |                                 |
-+-------------------------------------------------------------------------------------------+-------------------------+---------------------------------+
-| > Dimethyl ether *(Start by making two methyl groups)*                                    |                         |                                 |
-| >                                                                                         |                         |                                 |
-| > *Hint: from the name of this molecule, which functional group must this molecule have?* |                         |                                 |
-+-------------------------------------------------------------------------------------------+-------------------------+---------------------------------+
++-------------------------------------------------------------------------------------------+-------------------------+--------------------------+
+| > **Molecule**                                                                            | > **Molecular Formula** | > **Structural formula** |
++===========================================================================================+=========================+==========================+
+| > Ethanol *(Start by making a hydroxyl group.*                                            |                         |                          |
++-------------------------------------------------------------------------------------------+-------------------------+--------------------------+
+| > Dimethyl ether *(Start by making two methyl groups)*                                    |                         |                          |
+| >                                                                                         |                         |                          |
+| > *Hint: from the name of this molecule, which functional group must this molecule have?* |                         |                          |
++-------------------------------------------------------------------------------------------+-------------------------+--------------------------+
 
 > Chemical reactions involve the breaking and forming of bonds. In this exercise, you will use molecular models to simulate these processes by modeling the formation of urea from ammonia
 >
