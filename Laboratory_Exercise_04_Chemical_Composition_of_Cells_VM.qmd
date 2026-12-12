@@ -15,7 +15,7 @@ B. Lactose\
 C. Glucose\
 D. Starch
 
-**2. Benedict\'s reagent is used to detect the presence of:**
+**2. Benedict's reagent is used to detect the presence of:**
 
 A. Proteins\
 B. Lipids\
@@ -27,7 +27,7 @@ D. Starch
 A. Iodine\
 B. Sudan III\
 C. Biuret\
-D. Benedict\'s
+D. Benedict's
 
 **4. Which carbohydrate serves as the primary storage polysaccharide in plants?**
 
@@ -48,7 +48,7 @@ D. It determines the pH of a solution.
 A. Iodine\
 B. Sudan III\
 C. Biuret\
-D. Benedict\'s
+D. Benedict's
 
 **Short Answer (4 pts total)**
 
@@ -70,7 +70,7 @@ Upon completion of this laboratory exercise, students will be able to:
 
 5.  Explain the chemical principles behind qualitative tests used to detect carbohydrates, proteins, and lipids.
 
-6.  Perform Benedict\'s, iodine, Biuret, and Sudan III tests safely and accurately.
+6.  Perform Benedict's, iodine, Biuret, and Sudan III tests safely and accurately.
 
 7.  Interpret positive and negative test results using appropriate experimental controls.
 
@@ -126,7 +126,7 @@ The chemical formula for glucose is C~6~H~12~O~6~. In humans, glucose is an impo
 
 Galactose (part of lactose, or milk sugar) and fructose (found in sucrose, in fruit) are other common monosaccharides.
 
-Monosaccharides are considered **reducing sugars**, meaning they possess a free aldehyde or ketone group capable of reducing certain chemical reagents such as Benedict\'s reagent.
+Monosaccharides are considered **reducing sugars**, meaning they possess a free aldehyde or ketone group capable of reducing certain chemical reagents such as Benedict's reagent.
 
 ![](images/lab04/fig-01.jpg){width="5.14686132983377in" height="1.5085017497812774in"}
 
@@ -138,15 +138,11 @@ Disaccharides are formed when two monosaccharides join together through a dehydr
 
 Examples include:
 
-  -----------------------------------------------------------------------
-  **Disaccharide**              **Composed of**
-  ----------------------------- -----------------------------------------
-  Maltose                       Glucose + Glucose
-
-  Lactose                       Glucose + Galactose
-
-  Sucrose                       Glucose + Fructose
-  -----------------------------------------------------------------------
+| **Disaccharide** | **Composed of**     |
+|:-----------------|:--------------------|
+| Maltose          | Glucose + Glucose   |
+| Lactose          | Glucose + Galactose |
+| Sucrose          | Glucose + Fructose  |
 
 Some disaccharides (maltose and lactose) are reducing sugars, whereas sucrose is considered a non-reducing sugar because its reactive groups are involved in the glycosidic bond.
 
@@ -328,7 +324,7 @@ Results are based on observations such as:
 
 Example:
 
-Benedict\'s test indicates whether reducing sugars are present.
+Benedict's test indicates whether reducing sugars are present.
 
 This laboratory uses **qualitative testing**.
 
@@ -362,7 +358,7 @@ A positive control contains a substance known to produce the expected positive r
 
 Example:
 
-Glucose solution serves as the positive control for Benedict\'s test because glucose is reducing sugar.
+Glucose solution serves as the positive control for Benedict's test because glucose is reducing sugar.
 
 A successful positive control confirms that:
 
@@ -390,7 +386,7 @@ It confirms that:
 
 - Handle all reagents carefully. Sudan III is flammable and can stain skin and clothing.
 
-- Benedict\'s reagent and Biuret reagent contain copper compounds that should not be ingested.
+- Benedict's reagent and Biuret reagent contain copper compounds that should not be ingested.
 
 - Use caution when working with hot water baths.
 
@@ -402,9 +398,9 @@ Wash your hands before leaving the laboratory.
 
 **Reagents**
 
-- Benedict\'s reagent
+- Benedict's reagent
 
-- Lugol\'s iodine solution
+- Lugol's iodine solution
 
 - Biuret reagent
 
@@ -432,29 +428,24 @@ Wash your hands before leaving the laboratory.
 
 **Principle**
 
-Benedict\'s reagent detects reducing sugars containing free aldehyde or ketone groups.
+Benedict's reagent detects reducing sugars containing free aldehyde or ketone groups.
 
 When heated, reducing sugars reduce copper (II) ions (Cu²⁺) to copper (I) oxide (Cu₂O), producing a colored precipitate.
 
 **Positive Results**
 
-  -----------------------------------------------------------------------
-  **Color**        **Approximate Sugar Amount**
-  ---------------- ------------------------------------------------------
-  Green            Low
-
-  Yellow           Moderate
-
-  Orange           High
-
-  Brick-red        Very high
-  -----------------------------------------------------------------------
+| **Color** | **Approximate Sugar Amount** |
+|:----------|:-----------------------------|
+| Green     | Low                          |
+| Yellow    | Moderate                     |
+| Orange    | High                         |
+| Brick-red | Very high                    |
 
 **Negative Result -** Blue
 
 ![](images/lab04/fig-04.jpg){.no-invert width="4.568483158355206in" height="1.7240551181102362in"}
 
-Image source: microbiology information.com [Benedict\'s Test- Principle, Preparation, Procedure and Result Interpretation](https://microbiologyinfo.com/benedicts-test-principle-composition-preparation-procedure-and-result-interpretation/)
+Image source: microbiology information.com [Benedict's Test- Principle, Preparation, Procedure and Result Interpretation](https://microbiologyinfo.com/benedicts-test-principle-composition-preparation-procedure-and-result-interpretation/)
 
 **Procedure**
 
@@ -474,7 +465,7 @@ A. Label Six clean test tubes:
 
 1.  Add 2 mL of each sample into the appropriately labeled tube.
 
-2.  Add 1-2 mL of Benedict\'s reagent to each tube.
+2.  Add 1-2 mL of Benedict's reagent to each tube.
 
 3.  Mix gently.
 
@@ -489,6 +480,8 @@ A. Label Six clean test tubes:
 Table 1: Benedicts test for reducing sugars
 
 ![](images/lab04/fig-05.png){width="6.013581583552056in" height="2.0869706911636046in"}
+
+### ![](images/paste-1.png)
 
 ### **Part II. Iodine Test for Starch**
 
@@ -512,7 +505,7 @@ Iodine molecules become trapped inside the helical structure of amylose, produci
 
 2.  Add 2 mL of each sample.
 
-3.  Add 2--3 drops of Lugol\'s iodine solution.
+3.  Add 2--3 drops of Lugol's iodine solution.
 
 4.  Gently swirl the tube.
 
@@ -520,17 +513,16 @@ Iodine molecules become trapped inside the helical structure of amylose, produci
 
 6.  Record your results in the table.
 
-  -----------------------------------------------------------------------
-  **Color**                      **Interpretation**
-  ------------------------------ ----------------------------------------
-  Yellow-Brown                   Negative
-
-  Blue-Black                     Positive for starch
-  -----------------------------------------------------------------------
+| **Color**    | **Interpretation**  |
+|:-------------|:--------------------|
+| Yellow-Brown | Negative            |
+| Blue-Black   | Positive for starch |
 
 ![](images/lab04/fig-06.jpg){.no-invert width="6.0827143482064745in" height="1.8200273403324585in"}
 
 ![](images/lab04/fig-07.png){width="6.5in" height="2.6069444444444443in"}
+
+![](images/paste-2.png)
 
 ### **Part III. Biuret Test for Proteins**
 
@@ -564,19 +556,18 @@ Copper ions in Biuret reagent react with peptide bonds in proteins under alkalin
 
 **Biuret Test Results**
 
-  -----------------------------------------------------------------------
-  **Color**                   **Interpretation**
-  --------------------------- -------------------------------------------
-  Blue                        Negative
-
-  Violet/Purple               Positive for protein
-  -----------------------------------------------------------------------
+| **Color**     | **Interpretation**   |
+|:--------------|:---------------------|
+| Blue          | Negative             |
+| Violet/Purple | Positive for protein |
 
 ![](images/lab04/fig-08.jpg){.no-invert width="2.602338145231846in" height="1.5355030621172354in"}
 
-Image source:m:[T esting for Biological Molecules (Benedict\'s, Iodine, Emulsion, Biuret) - Microbe Notes](https://microbenotes.com/testing-for-biological-molecules/)
+Image source:m:[T esting for Biological Molecules (Benedict's, Iodine, Emulsion, Biuret) - Microbe Notes](https://microbenotes.com/testing-for-biological-molecules/)
 
 ![](images/lab04/fig-09.png){width="6.50163167104112in" height="2.470185914260717in"}
+
+![](images/paste-3.png)
 
 ### **Part IV. Sudan III Test for Lipids**
 
@@ -648,21 +639,18 @@ The Sudan III test is a qualitative test used to detect the presence of lipids (
 
 **Results**
 
-  ------------------------------------------------------------------------
-  **Observation**                                    **Interpretation**
-  -------------------------------------------------- ---------------------
-  Bright orange-red or red stained spot remains      Positive for lipids
-
-  Little or no red/orange staining                   Negative for lipids
-
-                                                     
-  ------------------------------------------------------------------------
+| **Observation**                               | **Interpretation**  |
+|:----------------------------------------------|:--------------------|
+| Bright orange-red or red stained spot remains | Positive for lipids |
+| Little or no red/orange staining              | Negative for lipids |
 
 > ![](images/lab04/fig-10.jpg){.no-invert width="3.424857830271216in" height="1.9682524059492563in"}
 
 Image Source: [A Biology Laboratory Exercise Using Macromolecule Assays to Distinguish Four Types of Milk - PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3577220/)
 
 ![](images/lab04/fig-11.png){width="6.5in" height="3.2368055555555557in"}
+
+![](images/paste-4.png)
 
 ### **Unknown Solution Identification**
 
@@ -689,6 +677,8 @@ After completing **Table 5**, transfer your experimental results from **Tables 1
 ![](images/lab04/fig-15.png){width="6.5in" height="3.9930555555555554in"}
 
 This reference table can be used by students to predict qualitative test results and compare them with their experimental observations during food composition analysis and unknown identification exercises.
+
+![](images/paste-5.png)
 
 ### **Cleanup**
 
@@ -721,7 +711,7 @@ B. Lactose\
 C. Glucose\
 D. Starch
 
-**2. Benedict\'s reagent is used to detect the presence of:**
+**2. Benedict's reagent is used to detect the presence of:**
 
 A. Proteins\
 B. Lipids\
@@ -758,17 +748,12 @@ These questions require you to analyze your results and apply the concepts learn
 
 An unknown sample produced the following results:
 
-  -----------------------------------------------------------------------
-  **Test**                              **Result**
-  ------------------------------------- ---------------------------------
-  Benedict\'s                           Brick-red
-
-  Iodine                                Negative
-
-  Biuret                                Negative
-
-  Sudan III                             Negative
-  -----------------------------------------------------------------------
+| **Test**   | **Result** |
+|:-----------|:-----------|
+| Benedict's | Brick-red  |
+| Iodine     | Negative   |
+| Biuret     | Negative   |
+| Sudan III  | Negative   |
 
 **a. Which biological molecule is present? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
 
@@ -778,28 +763,23 @@ An unknown sample produced the following results:
 
 Another unknown sample produced these results:
 
-  -----------------------------------------------------------------------
-  **Test**                            **Result**
-  ----------------------------------- -----------------------------------
-  Benedict\'s                         Negative
-
-  Iodine                              Blue-black
-
-  Biuret                              Negative
-
-  Sudan III                           Negative
-  -----------------------------------------------------------------------
+| **Test**   | **Result** |
+|:-----------|:-----------|
+| Benedict's | Negative   |
+| Iodine     | Blue-black |
+| Biuret     | Negative   |
+| Sudan III  | Negative   |
 
 **a. Identify the biological molecule present. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
 
-**b. Explain why Benedict\'s test was negative while iodine was positive.**
+**b. Explain why Benedict's test was negative while iodine was positive.**
 
 **4. Case Study (3 pts)**
 
 A nutrition scientist analyzes two food samples.
 
-- Sample A is positive for Sudan III but negative for Benedict\'s.
+- Sample A is positive for Sudan III but negative for Benedict's.
 
-- Sample B is positive for Benedict\'s but negative for Sudan III.
+- Sample B is positive for Benedict's but negative for Sudan III.
 
 **Compare the composition of the two samples and explain which would provide immediate energy and which would serve as long-term energy storage.**
