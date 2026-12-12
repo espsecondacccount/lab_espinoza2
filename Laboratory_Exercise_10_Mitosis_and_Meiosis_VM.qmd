@@ -128,21 +128,14 @@ During this activity you will work in *pairs.*
 
 **Data Table 10.1: Number of Cells Observed**
 
-  ------------------------------------------------------------------------------
-  **Phase**    **Individual totals**   **Group Total**           **Percent**
-  ------------ ----------------------- ------------------------- ---------------
-  Interphase
-
-  Prophase
-
-  Metaphase
-
-  Anaphase
-
-  Telophase
-
-  Total                                                          100%
-  ------------------------------------------------------------------------------
+| **Phase**  | **Individual totals** | **Group Total** | **Percent** |
+|:-----------|:----------------------|:----------------|:------------|
+| Interphase | 251                   | 500             | 59          |
+| Prophase   | 224                   | 265             | 31          |
+| Metaphase  | 30                    | 40              | 5           |
+| Anaphase   | 16                    | 23              | 3           |
+| Telophase  | 8                     | 17              | 2           |
+| Total      | 529                   | 845             | 100%        |
 
 ### **Calculating Mitotic Index**
 
@@ -180,21 +173,18 @@ Cells in mitosis = Prophase + Metaphase + Anaphase + Telophase
 
 **Data Table 10.2: Comparison of Plant and Animal Mitotic Cells**
 
-  -----------------------------------------------------------------------------
-  **Characteristic**      **Plant Cells**            **Animal Cells**
-  ----------------------- -------------------------- --------------------------
-  Cell shape
-
-  Cell wall present?
-
-  Cytokinesis mechanism
-
-  Centrioles visible?
-  -----------------------------------------------------------------------------
+| **Characteristic**    | **Plant Cells**   | **Animal Cells** |
+|:----------------------|:------------------|:-----------------|
+| Cell shape            | square            | blob             |
+| Cell wall present?    | yes               | no               |
+| Cytokinesis mechanism | cell plate / wall | cleavage furrow  |
+| Centrioles visible?   | no                | yes              |
 
 ### **Analysis Questions**
 
 1.  How does cytokinesis differ in plants and animals?
+
+    in plants a cell plate or wall is formed, si
 
 2.  Why do rapidly growing embryos exhibit high mitotic activity?
 
@@ -304,29 +294,18 @@ Using the 2n = 4 model:
 
 **Data Table 10.3: Gamete Combinations from Independent Assortment**
 
-  ------------------------------------
-  **Trial**   **Gamete Combination**
-  ----------- ------------------------
-  1
-
-  2
-
-  3
-
-  4
-
-  5
-
-  6
-
-  7
-
-  8
-
-  9
-
-  10
-  ------------------------------------
+| **Trial** | **Gamete Combination** |
+|:----------|:-----------------------|
+| 1         |                        |
+| 2         |                        |
+| 3         |                        |
+| 4         |                        |
+| 5         |                        |
+| 6         |                        |
+| 7         |                        |
+| 8         |                        |
+| 9         |                        |
+| 10        |                        |
 
 ### **Analysis**
 
@@ -344,23 +323,15 @@ Complete the table.
 
 **Data Table 10.4: Comparison of Mitosis and Meiosis**
 
-  -----------------------------------------------------------
-  **Characteristic**              **Mitosis**   **Meiosis**
-  ------------------------------- ------------- -------------
-  Number of divisions
-
-  Number of daughter cells
-
-  Chromosome number maintained?
-
-  Crossing over occurs?
-
-  Genetic variation produced?
-
-  Cell type produced
-
-  Biological purpose
-  -----------------------------------------------------------
+| **Characteristic**            | **Mitosis** | **Meiosis** |
+|:------------------------------|:------------|:------------|
+| Number of divisions           |             |             |
+| Number of daughter cells      |             |             |
+| Chromosome number maintained? |             |             |
+| Crossing over occurs?         |             |             |
+| Genetic variation produced?   |             |             |
+| Cell type produced            |             |             |
+| Biological purpose            |             |             |
 
 ## **Post-Lab Discussion Questions**
 

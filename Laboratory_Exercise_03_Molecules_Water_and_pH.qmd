@@ -365,17 +365,17 @@ In this exercise, you will observe how water can move from one container to anot
 **Table 3 (Paper Towel Water Movement Observations):**\
 A table for recording observations during an experiment where a paper towel connects two beakers, one with water and one empty. Students note changes over time, such as water movement and levels in each beaker, at regular intervals.
 
-+--------------------+--------------------------------------------------+
-| > **Elapsed Time** | **Observations**                                 |
-| >                  |                                                  |
-| > **(in minutes)** |                                                  |
-+:==================:+==================================================+
-| 0                  |                                                  |
-+--------------------+--------------------------------------------------+
-| 60                 |                                                  |
-+--------------------+--------------------------------------------------+
-| 120                |                                                  |
-+--------------------+--------------------------------------------------+
++--------------------+-------------------------------------------------+
+| > **Elapsed Time** | **Observations**                                |
+| >                  |                                                 |
+| > **(in minutes)** |                                                 |
++:==================:+=================================================+
+| 0                  |                                                 |
++--------------------+-------------------------------------------------+
+| 60                 |                                                 |
++--------------------+-------------------------------------------------+
+| 120                |                                                 |
++--------------------+-------------------------------------------------+
 
 ## **Activity 3: Demonstration of Surface Tension (Adhesion and Cohesion)**
 
@@ -411,17 +411,17 @@ You will use a molecular model kit to build three-dimensional representations of
 > **Table 5 (Element Spheres and Bonding):**\
 > A table for identifying common elements shown as spheres in molecular models, with columns to list each element and the number of bonds it typically forms.
 
-+--------------------+--------------------+----------------------------+
-| > **Sphere color** | > **Element**      | > **\# of bonds it forms** |
-+:==================:+====================+============================+
-| > black            |                    |                            |
-+--------------------+--------------------+----------------------------+
-| > white            |                    |                            |
-+--------------------+--------------------+----------------------------+
-| > red              |                    |                            |
-+--------------------+--------------------+----------------------------+
-| > blue             |                    |                            |
-+--------------------+--------------------+----------------------------+
++--------------------+-------------------+----------------------------+
+| > **Sphere color** | > **Element**     | > **\# of bonds it forms** |
++:==================:+===================+============================+
+| > black            |                   |                            |
++--------------------+-------------------+----------------------------+
+| > white            |                   |                            |
++--------------------+-------------------+----------------------------+
+| > red              |                   |                            |
++--------------------+-------------------+----------------------------+
+| > blue             |                   |                            |
++--------------------+-------------------+----------------------------+
 
 2.  Build a molecular model for each molecule listed in the table below. Use the molecular formula to collect the correct spheres first, then put them together so that every hole is filled with a bond. Have your instructor verify your models Write the structural formula from the model you built in the table below. *Hint: some of these molecules may include double or triple bonds*
 
